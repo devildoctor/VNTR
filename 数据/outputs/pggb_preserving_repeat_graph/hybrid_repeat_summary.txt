@@ -1,0 +1,24 @@
+PGGB-preserving hybrid repeat-aware graph summary
+source_gfa: 数据\IRF2BPL.HPRC.fa.3034e58.11fba48.904d69e.smooth.final.gfa
+repeat_region_1based: 250-360 (fixed)
+auto_repeat_window: False
+samples: 47
+sort_by: total,CAG,path-pattern,sample-name
+min_core_support: 24
+min_alt_support: 2
+show_private_events: False
+filter_low_support: False
+pggb_nonrepeat_nodes_kept: 61
+boundary_split_nodes: 10
+repeat_nodes: 50
+low_support_repeat_nodes: 5
+edges: 176
+paths: 47
+
+Design:
+- Non-repeat nodes are original pggb S segments and keep their original segment IDs.
+- Only pggb segments crossed by repeat boundaries are split into PGGB_SPLIT nodes.
+- Repeat nodes use RA_* IDs and carry MT/CL/SC/SM tags for motif, repeat column, support, and samples.
+- P lines describe each full sequencing path through original pggb nodes plus the repeat-aware module.
+- repeat_region_tracks.html is the primary per-path comparison view.
+- repeat_region_motif_graph.html shows core/alt repeat edges; private edges are hidden unless requested.

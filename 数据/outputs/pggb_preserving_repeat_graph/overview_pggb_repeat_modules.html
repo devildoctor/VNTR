@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>PGGB repeat module overview</title>
+<style>
+body{margin:0;background:#f7f8f4;color:#17201b;font-family:Arial,'Microsoft YaHei',sans-serif}
+header{background:#17201b;color:white;padding:14px 18px}main{padding:18px}
+.module{display:grid;grid-template-columns:1fr 210px 1fr;gap:12px;align-items:center;margin:28px 0}
+.box{border:1px solid #cfd5cc;background:white;border-radius:6px;padding:18px;text-align:center}
+.repeat{border:2px solid #b54f48;background:#fff7f6}.arrow{height:2px;background:#758078}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(120px,1fr));gap:10px}.metric{background:white;border:1px solid #d9ddd5;border-radius:6px;padding:12px}
+a{color:#8f302b}
+</style></head><body><header><strong>overview_pggb_repeat_modules.html</strong>
+<div>Full graph keeps pggb style; repeat region 250-360 (fixed) is expanded as a motif module.</div></header>
+<main>
+<div class="module">
+  <div class="box">Left pggb graph<br><small>original non-repeat S/L/P structure</small></div>
+  <div class="box repeat">repeat-aware motif module<br><small>CAG / CAA / GCG / GCC / RAW</small></div>
+  <div class="box">Right pggb graph<br><small>original non-repeat S/L/P structure</small></div>
+</div>
+<section class="grid">
+<div class="metric"><strong>61</strong><br>pggb non-repeat nodes kept</div>
+<div class="metric"><strong>10</strong><br>boundary split nodes</div>
+<div class="metric"><strong>50</strong><br>repeat motif/RAW nodes</div>
+<div class="metric"><strong>176</strong><br>hybrid graph edges</div>
+<div class="metric"><strong>47</strong><br>paths</div>
+</section>
+<p>Open <a href="full_sequence_tracks.html">full_sequence_tracks.html</a> to see where the repeat module sits in each full path, 
+<a href="repeat_region_tracks.html">repeat_region_tracks.html</a> for per-path repeat differences, 
+<a href="repeat_region_motif_graph.html">repeat_region_motif_graph.html</a> for core/alt graph structure, and 
+<a href="repeat_region_copy_counts.tsv">repeat_region_copy_counts.tsv</a> for counts.</p>
+</main></body></html>

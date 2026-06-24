@@ -1,0 +1,5 @@
+input_files	322
+k	3
+paths	322
+nodes	64
+edges	242

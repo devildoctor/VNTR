@@ -1,0 +1,7 @@
+parameter	value
+min_core_support	23
+min_alt_support	2
+singleton_mode	annotate
+max_gap_bridge	2
+insertion_mode	block
+alternation_mode	periodic-block

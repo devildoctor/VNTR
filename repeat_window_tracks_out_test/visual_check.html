@@ -1,0 +1,145 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>visual_check: repeat windows +/- 20 bp</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #1f2937; background: #f8fafc; }
+    header { position: sticky; top: 0; z-index: 5; background: white; border-bottom: 1px solid #d1d5db; padding: 12px 14px; }
+    h1 { margin: 0 0 8px; font-size: 18px; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    input, select, button { height: 30px; font-size: 13px; }
+    button { border: 1px solid #9ca3af; background: white; border-radius: 4px; cursor: pointer; }
+    #viewport { height: calc(100vh - 86px); overflow: hidden; cursor: grab; background: #f3f4f6; }
+    #viewport.dragging { cursor: grabbing; }
+    svg { background: #fbfbf8; transform-origin: 0 0; }
+    .track-line { stroke: #cbd5e1; stroke-width: 2; fill: none; }
+    .window-label { font-size: 11px; fill: #374151; dominant-baseline: middle; }
+    .kmer-dot { stroke: white; stroke-width: .8; cursor: pointer; }
+    .repeat-box { fill: #fde047; opacity: .20; stroke: #ca8a04; stroke-width: .8; cursor: pointer; }
+    .repeat-segment { opacity: .86; stroke: white; stroke-width: .25; cursor: pointer; }
+    .repeat-boundary { stroke: #92400e; stroke-width: 1.1; stroke-dasharray: 2 2; pointer-events: none; }
+    .repeat-box.active, .repeat-segment.active, .kmer-dot.active { stroke: #111827; stroke-width: 2.4; }
+    .badge { display: inline-block; padding: 2px 8px; margin-right: 6px; border-radius: 12px; background: #eef2ff; }
+    #details { position: fixed; right: 14px; bottom: 14px; width: 390px; max-height: 42vh; overflow: auto; background: white; border: 1px solid #d1d5db; box-shadow: 0 12px 30px rgba(15,23,42,.16); padding: 10px; font-size: 12px; }
+    .legend { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; align-items: center; }
+    .legend-item { display: inline-flex; gap: 4px; align-items: center; }
+    .swatch { width: 12px; height: 12px; border-radius: 2px; border: 1px solid rgba(15,23,42,.22); display: inline-block; }
+    code { font-family: Consolas, monospace; word-break: break-all; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>visual_check: repeat windows +/- 20 bp</h1>
+  <div class="controls">
+    <span id="stats"></span>
+    <label>Motif <input id="motifSearch" placeholder="CAG"></label>
+    <button id="zoomIn">Zoom in</button>
+    <button id="zoomOut">Zoom out</button>
+    <button id="reset">Reset</button>
+  </div>
+</header>
+<div id="viewport">
+  <svg id="svg" width="1200" height="720" viewBox="0 0 1200 720">
+    <g id="content"></g>
+  </svg>
+</div>
+<div id="details">Each row is one tandem-repeat window. Pale yellow marks the repeat range; colored bars inside it show repeat k-mers in order.</div>
+<script>
+const DATA = {"k":3,"stepX":8,"rowH":16,"width":1200,"height":720,"kmers":[{"id":0,"seq":"AAA","support":2,"color":"#db2777"},{"id":1,"seq":"AAC","support":3,"color":"#4f46e5"},{"id":2,"seq":"AAG","support":2,"color":"#d9480f"},{"id":3,"seq":"ACA","support":2,"color":"#4f46e5"},{"id":4,"seq":"ACC","support":2,"color":"#dc2626"},{"id":5,"seq":"ACT","support":2,"color":"#0891b2"},{"id":6,"seq":"AGA","support":2,"color":"#d9480f"},{"id":7,"seq":"AGC","support":1,"color":"#059669"},{"id":8,"seq":"AGG","support":1,"color":"#4f46e5"},{"id":9,"seq":"AGT","support":2,"color":"#2563eb"},{"id":10,"seq":"ATA","support":1,"color":"#ca8a04"},{"id":11,"seq":"ATG","support":1,"color":"#2563eb"},{"id":12,"seq":"ATT","support":3,"color":"#059669"},{"id":13,"seq":"CAA","support":1,"color":"#4f46e5"},{"id":14,"seq":"CAG","support":3,"color":"#059669"},{"id":15,"seq":"CAT","support":2,"color":"#0891b2"},{"id":16,"seq":"CCA","support":1,"color":"#dc2626"},{"id":17,"seq":"CCC","support":2,"color":"#d9480f"},{"id":18,"seq":"CCT","support":2,"color":"#65a30d"},{"id":19,"seq":"CTA","support":2,"color":"#0891b2"},{"id":20,"seq":"CTC","support":2,"color":"#65a30d"},{"id":21,"seq":"CTG","support":3,"color":"#7c3aed"},{"id":22,"seq":"CTT","support":1,"color":"#db2777"},{"id":23,"seq":"GAA","support":2,"color":"#d9480f"},{"id":24,"seq":"GAC","support":1,"color":"#059669"},{"id":25,"seq":"GAG","support":1,"color":"#4f46e5"},{"id":26,"seq":"GCA","support":1,"color":"#059669"},{"id":27,"seq":"GCT","support":2,"color":"#7c3aed"},{"id":28,"seq":"GGA","support":1,"color":"#4f46e5"},{"id":29,"seq":"GGG","support":1,"color":"#059669"},{"id":30,"seq":"GGT","support":1,"color":"#0891b2"},{"id":31,"seq":"GTC","support":2,"color":"#7c3aed"},{"id":32,"seq":"GTT","support":2,"color":"#dc2626"},{"id":33,"seq":"TAA","support":2,"color":"#ca8a04"},{"id":34,"seq":"TAC","support":2,"color":"#0891b2"},{"id":35,"seq":"TAG","support":1,"color":"#2563eb"},{"id":36,"seq":"TAT","support":1,"color":"#059669"},{"id":37,"seq":"TCA","support":2,"color":"#0891b2"},{"id":38,"seq":"TCC","support":1,"color":"#65a30d"},{"id":39,"seq":"TCG","support":1,"color":"#7c3aed"},{"id":40,"seq":"TCT","support":3,"color":"#db2777"},{"id":41,"seq":"TGC","support":1,"color":"#7c3aed"},{"id":42,"seq":"TGG","support":1,"color":"#0891b2"},{"id":43,"seq":"TGT","support":1,"color":"#dc2626"},{"id":44,"seq":"TTA","support":3,"color":"#059669"},{"id":45,"seq":"TTC","support":2,"color":"#db2777"},{"id":46,"seq":"TTT","support":1,"color":"#7c3aed"}],"windows":[{"id":"HG00514.0#R001","path":"HG00514.0","file":"E:\\基因组\\项目\\dank\\danbing-tk\\test\\input\\HG00514.0.fa","header":"stitch.054.4.122019.chr12.2170000.2330000/56127/72110","seqLength":15983,"windowStart":2060,"windowEnd":2115,"repeatStart":2080,"repeatEnd":2095,"motif":"TTT","copies":5,"repeatSeq":"TTTTTTTTTTTTTTT","kmers":[27,21,42,29,30,31,38,16,15,11,42,29,30,32,46,44,33,1,5,22,46,46,46,46,46,46,46,46,46,46,46,46,46,45,37,14,9,31,40,22,46,45,38,17,16,15,10,34,3,15,12,45,39]},{"id":"HG00514.0#R002","path":"HG00514.0","file":"E:\\基因组\\项目\\dank\\danbing-tk\\test\\input\\HG00514.0.fa","header":"stitch.054.4.122019.chr12.2170000.2330000/56127/72110","seqLength":15983,"windowStart":4459,"windowEnd":4514,"repeatStart":4479,"repeatEnd":4494,"motif":"AAA","copies":5,"repeatSeq":"AAAAAAAAAAAAAAA","kmers":[41,27,20,37,14,7,26,15,12,45,40,21,41,27,21,41,26,14,6,23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,4,18,19,35,9,32,44,34,5,19,35,8,28,23,0,2,7]},{"id":"HG00514.0#R003","path":"HG00514.0","file":"E:\\基因组\\项目\\dank\\danbing-tk\\test\\input\\HG00514.0.fa","header":"stitch.054.4.122019.chr12.2170000.2330000/56127/72110","seqLength":15983,"windowStart":15324,"windowEnd":15382,"repeatStart":15344,"repeatEnd":15362,"motif":"AAA","copies":6,"repeatSeq":"AAAAAAAAAAAAAAAAAA","kmers":[3,14,6,25,6,24,4,17,18,21,43,31,40,20,40,19,36,12,44,33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,6,23,1,3,13,2,6,23,2,6,23,2,6,23,0,2,6]}]};
+const kmers = new Map(DATA.kmers.map(k => [k.id, k]));
+const viewport = document.getElementById('viewport');
+const svg = document.getElementById('svg');
+const content = document.getElementById('content');
+const details = document.getElementById('details');
+let scale = 1, tx = 0, ty = 0;
+document.getElementById('stats').innerHTML =
+  `<span class="badge">k: ${DATA.k}</span><span class="badge">windows: ${DATA.windows.length}</span><span class="badge">unique k-mers: ${DATA.kmers.length}</span><span class="badge">canvas: ${DATA.width} x ${DATA.height}</span>`;
+function make(tag, attrs = {}, text = '') {
+  const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  if (text) el.textContent = text;
+  return el;
+}
+function applyTransform() { svg.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`; }
+function repeatKmerStart(w) { return Math.max(0, w.repeatStart - w.windowStart); }
+function repeatKmerEnd(w) { return Math.min(w.kmers.length, w.repeatEnd - w.windowStart - DATA.k + 1); }
+function repeatKmers(w) {
+  const seen = new Set();
+  const out = [];
+  for (let j = repeatKmerStart(w); j < repeatKmerEnd(w); j++) {
+    const km = kmers.get(w.kmers[j]);
+    if (!km || seen.has(km.seq)) continue;
+    seen.add(km.seq);
+    out.push(km);
+  }
+  return out;
+}
+function repeatLegend(w) {
+  const items = repeatKmers(w).map(km => `<span class="legend-item"><span class="swatch" style="background:${km.color}"></span><code>${km.seq}</code></span>`);
+  return items.length ? `<div class="legend"><b>repeat k-mers</b>${items.join('')}</div>` : '';
+}
+function showWindow(w) {
+  document.querySelectorAll('.active').forEach(e => e.classList.remove('active'));
+  document.querySelectorAll(`[data-window="${w.id}"]`).forEach(e => e.classList.add('active'));
+  details.innerHTML = `<b>${w.id}</b><br>path: ${w.path}<br>motif: <code>${w.motif}</code><br>copies: ${w.copies}<br>repeat: ${w.repeatStart}-${w.repeatEnd}<br>window: ${w.windowStart}-${w.windowEnd}<br><code>${w.repeatSeq}</code>${repeatLegend(w)}`;
+}
+function showRepeatKmer(w, km, pos) {
+  showWindow(w);
+  document.querySelectorAll(`[data-window="${w.id}"][data-repeat-kmer="${km.seq}"]`).forEach(e => e.classList.add('active'));
+  details.innerHTML = `<b>${w.id}</b><br>position: ${pos}<br>k-mer: <code>${km.seq}</code><br>motif: <code>${w.motif}</code><br>repeat: ${w.repeatStart}-${w.repeatEnd}${repeatLegend(w)}`;
+}
+function draw() {
+  for (let i = 0; i < DATA.windows.length; i++) {
+    const w = DATA.windows[i];
+    const y = 50 + i * DATA.rowH;
+    content.appendChild(make('text', {x: 10, y, class: 'window-label'}, `${w.id} ${w.motif}x${w.copies}`));
+    const line = make('line', {x1: 210, y1: y, x2: 210 + w.kmers.length * DATA.stepX, y2: y, class: 'track-line'});
+    content.appendChild(line);
+    const repeatX = 210 + Math.max(0, w.repeatStart - w.windowStart) * DATA.stepX;
+    const repeatW = Math.max(4, (w.repeatEnd - w.repeatStart) * DATA.stepX);
+    const box = make('rect', {x: repeatX, y: y - DATA.rowH * .42, width: repeatW, height: DATA.rowH * .84, class: 'repeat-box', 'data-window': w.id, 'data-motif': w.motif});
+    box.addEventListener('click', () => showWindow(w));
+    content.appendChild(box);
+    content.appendChild(make('line', {x1: repeatX, y1: y - DATA.rowH * .48, x2: repeatX, y2: y + DATA.rowH * .48, class: 'repeat-boundary'}));
+    content.appendChild(make('line', {x1: repeatX + repeatW, y1: y - DATA.rowH * .48, x2: repeatX + repeatW, y2: y + DATA.rowH * .48, class: 'repeat-boundary'}));
+    for (let j = repeatKmerStart(w); j < repeatKmerEnd(w); j++) {
+      const km = kmers.get(w.kmers[j]);
+      if (!km) continue;
+      const pos = w.windowStart + j;
+      const seg = make('rect', {x: 210 + j * DATA.stepX, y: y - DATA.rowH * .29, width: Math.max(1, DATA.stepX), height: DATA.rowH * .58, fill: km.color, class: 'repeat-segment', 'data-window': w.id, 'data-motif': w.motif, 'data-repeat-kmer': km.seq});
+      seg.appendChild(make('title', {}, `${w.id}\nposition: ${pos}\nrepeat k-mer: ${km.seq}`));
+      seg.addEventListener('click', () => showRepeatKmer(w, km, pos));
+      content.appendChild(seg);
+    }
+    for (let j = 0; j < w.kmers.length; j++) {
+      const km = kmers.get(w.kmers[j]);
+      const dot = make('circle', {cx: 210 + j * DATA.stepX, cy: y, r: 3, fill: km.color, class: 'kmer-dot', 'data-window': w.id, 'data-kmer': km.seq});
+      dot.appendChild(make('title', {}, `${w.id}\nposition: ${w.windowStart + j}\nk-mer: ${km.seq}`));
+      dot.addEventListener('click', () => { showWindow(w); dot.classList.add('active'); });
+      content.appendChild(dot);
+    }
+  }
+}
+function searchMotif(q) {
+  document.querySelectorAll('.active').forEach(e => e.classList.remove('active'));
+  if (!q) return;
+  const query = q.toUpperCase();
+  const boxes = document.querySelectorAll(`[data-motif="${query}"]`);
+  boxes.forEach(e => e.classList.add('active'));
+  details.innerHTML = `<b>Motif search</b><br><code>${query}</code><br>windows: ${boxes.length}`;
+}
+let dragging=false,sx=0,sy=0,ox=0,oy=0;
+viewport.addEventListener('mousedown', e => { dragging=true; sx=e.clientX; sy=e.clientY; ox=tx; oy=ty; viewport.classList.add('dragging'); });
+window.addEventListener('mouseup', () => { dragging=false; viewport.classList.remove('dragging'); });
+window.addEventListener('mousemove', e => { if(!dragging) return; tx=ox+e.clientX-sx; ty=oy+e.clientY-sy; applyTransform(); });
+viewport.addEventListener('wheel', e => { e.preventDefault(); scale=Math.max(.08, Math.min(5, scale*(e.deltaY<0?1.12:.89))); applyTransform(); }, {passive:false});
+document.getElementById('zoomIn').onclick = () => { scale *= 1.2; applyTransform(); };
+document.getElementById('zoomOut').onclick = () => { scale *= .8; applyTransform(); };
+document.getElementById('reset').onclick = () => { scale=1; tx=0; ty=0; applyTransform(); };
+document.getElementById('motifSearch').onchange = e => searchMotif(e.target.value);
+draw();
+applyTransform();
+</script>
+</body>
+</html>

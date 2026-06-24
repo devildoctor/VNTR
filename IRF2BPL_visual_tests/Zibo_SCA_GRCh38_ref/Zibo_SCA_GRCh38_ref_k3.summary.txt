@@ -1,0 +1,7 @@
+input_files	2
+reference_files	1
+k	3
+windows	444
+flank	80
+motif_lengths	3
+min_repeats	4

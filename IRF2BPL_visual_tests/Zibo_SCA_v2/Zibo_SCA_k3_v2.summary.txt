@@ -1,0 +1,6 @@
+input_files	1
+k	3
+windows	436
+flank	80
+motif_lengths	3
+min_repeats	4

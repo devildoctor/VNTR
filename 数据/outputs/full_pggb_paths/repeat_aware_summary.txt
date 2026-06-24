@@ -1,0 +1,22 @@
+IRF2BPL repeat-aware motif graph summary
+source_fasta: E:\基因组\项目\dank\数据\IRF2BPL.HPRC.fa.3034e58.11fba48.904d69e.smooth.final.gfa
+region_1based: 1-full
+samples: 47
+alignment_columns: 743
+min_core_support: 24
+min_alt_support: 2
+raw_nodes: 773
+raw_edges: 821
+nodes: 743
+edges: 763
+events: 12940
+event_types: raw_insertion:12456, gap_bridge:209, alt_node:99, long_gap_bridge:88, singleton_edge:58, singleton_node:30
+top_tokens: GGC:3243, CGC:2683, CAG:2676, TCG:1786, CTG:1784, TGC:1688, RAW:A:1597, GAG:1520, CAA:1495, GCC:1409, GAA:1017, RAW:C:987
+
+Interpretation:
+- Columns are aligned repeat-unit positions, not nucleotide coordinates.
+- Nodes are motif choices observed in each column.
+- Edges are observed transitions between consecutive non-gap nodes in each sample path.
+- The rendered graph keeps nodes and edges passing min_alt_support.
+- Low-support or singleton structures are preserved in repeat_aware_events.tsv.
+- Nodes passing min_core_support are the backbone candidates.

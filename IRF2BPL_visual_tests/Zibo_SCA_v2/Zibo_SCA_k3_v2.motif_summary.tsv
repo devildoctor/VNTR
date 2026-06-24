@@ -1,0 +1,9 @@
+motif	windows	paths	total_copies	min_copies	max_copies	mean_copies	total_repeat_bp	min_repeat_bp	max_repeat_bp	mean_repeat_bp	cycle_statuses	kmer_cycle
+AGC	3	3	65	4	37	21.67	195	12	111	65.00	cycle_consistent:3	AGC,GCA,CAG
+CAG	123	76	1832	4	51	14.89	5496	12	153	44.68	cycle_consistent:123	CAG,AGC,GCA
+CCG	1	1	9	9	9	9.00	27	27	27	27.00	cycle_consistent:1	CCG,CGC,GCC
+CGC	3	3	16	4	7	5.33	48	12	21	16.00	cycle_consistent:3	CGC,GCC,CCG
+GCA	7	6	101	4	35	14.43	303	12	105	43.29	cycle_consistent:7	GCA,CAG,AGC
+GCC	223	76	1325	4	10	5.94	3975	12	30	17.83	cycle_consistent:223	GCC,CCG,CGC
+GCG	23	23	114	4	5	4.96	342	12	15	14.87	cycle_consistent:23	GCG,CGG,GGC
+GGC	53	53	313	4	6	5.91	939	12	18	17.72	cycle_consistent:53	GGC,GCG,CGG

@@ -1,0 +1,3488 @@
+sample	step	node_id	orient	region	type	path_start	path_end	length	token
+seq1_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq1_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq1_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq1_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq1_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq1_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq1_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq1_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq1_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq1_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq1_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq1_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq1_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq1_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq1_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq1_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq1_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq1_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq1_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq1_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq1_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq1_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq1_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq1_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq1_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq1_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq1_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq1_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq1_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq1_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq1_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq1_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq1_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq1_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq1_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq1_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq1_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq1_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq1_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq1_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq1_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq1_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq1_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq1_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq1_1.0	45	PGGB_SPLIT_42_plus_361_459	+	boundary	PGGB_SPLIT	361	459	99	
+seq1_1.0	46	46	+	nonrepeat	PGGB	460	462	3	
+seq1_1.0	47	47	+	nonrepeat	PGGB	463	468	6	
+seq1_1.0	48	48	+	nonrepeat	PGGB	469	488	20	
+seq1_1.0	49	49	+	nonrepeat	PGGB	489	489	1	
+seq1_1.0	50	51	+	nonrepeat	PGGB	490	635	146	
+seq1_1.0	51	52	+	nonrepeat	PGGB	636	636	1	
+seq1_1.0	52	54	+	nonrepeat	PGGB	637	693	57	
+seq1_1.0	53	56	+	nonrepeat	PGGB	694	694	1	
+seq1_1.0	54	57	+	nonrepeat	PGGB	695	1007	313	
+seq1_1.0	55	58	+	nonrepeat	PGGB	1008	1008	1	
+seq1_1.0	56	60	+	nonrepeat	PGGB	1009	1088	80	
+seq1_1.0	57	62	+	nonrepeat	PGGB	1089	1089	1	
+seq1_1.0	58	63	+	nonrepeat	PGGB	1090	1244	155	
+seq1_1.0	59	64	+	nonrepeat	PGGB	1245	1245	1	
+seq1_1.0	60	66	+	nonrepeat	PGGB	1246	1271	26	
+seq1_1.0	61	67	+	nonrepeat	PGGB	1272	1272	1	
+seq1_1.0	62	69	+	nonrepeat	PGGB	1273	1505	233	
+seq1_1.0	63	70	+	nonrepeat	PGGB	1506	1506	1	
+seq1_1.0	64	72	+	nonrepeat	PGGB	1507	1945	439	
+seq1_1.0	65	73	+	nonrepeat	PGGB	1946	1946	1	
+seq1_1.0	66	75	+	nonrepeat	PGGB	1947	2030	84	
+seq1_1.0	67	76	+	nonrepeat	PGGB	2031	2031	1	
+seq1_1.0	68	78	+	nonrepeat	PGGB	2032	2042	11	
+seq1_1.0	69	79	+	nonrepeat	PGGB	2043	2043	1	
+seq1_1.0	70	81	+	nonrepeat	PGGB	2044	2273	230	
+seq1_1.0	71	82	+	nonrepeat	PGGB	2274	2274	1	
+seq1_1.0	72	84	+	nonrepeat	PGGB	2275	2306	32	
+seq1_1.0	73	85	+	nonrepeat	PGGB	2307	2307	1	
+seq1_1.0	74	87	+	nonrepeat	PGGB	2308	2391	84	
+seq2_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq2_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq2_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq2_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq2_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq2_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq2_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq2_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq2_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq2_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq2_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq2_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq2_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq2_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq2_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq2_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq2_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq2_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq2_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq2_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq2_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq2_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq2_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq2_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq2_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq2_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq2_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq2_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq2_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq2_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq2_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq2_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq2_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq2_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq2_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq2_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq2_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq2_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq2_1.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq2_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq2_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq2_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq2_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq2_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq2_1.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq2_1.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq2_1.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq2_1.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq2_1.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq2_1.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq2_1.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq2_1.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq2_1.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq2_1.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq2_1.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq2_1.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq2_1.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq2_1.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq2_1.0	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq2_1.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq2_1.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq2_1.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq2_1.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq2_1.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq2_1.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq2_1.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq2_1.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq2_1.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq2_1.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq2_1.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq2_1.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq2_1.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq2_1.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq2_1.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq1_65.5	1	1	+	nonrepeat	PGGB	1	54	54	
+seq1_65.5	2	3	+	nonrepeat	PGGB	55	55	1	
+seq1_65.5	3	4	+	nonrepeat	PGGB	56	225	170	
+seq1_65.5	4	5	+	nonrepeat	PGGB	226	226	1	
+seq1_65.5	5	7	+	nonrepeat	PGGB	227	235	9	
+seq1_65.5	6	8	+	nonrepeat	PGGB	236	236	1	
+seq1_65.5	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq1_65.5	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq1_65.5	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq1_65.5	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq1_65.5	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq1_65.5	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq1_65.5	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq1_65.5	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq1_65.5	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq1_65.5	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq1_65.5	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq1_65.5	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq1_65.5	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq1_65.5	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq1_65.5	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq1_65.5	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq1_65.5	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq1_65.5	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq1_65.5	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq1_65.5	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq1_65.5	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq1_65.5	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq1_65.5	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq1_65.5	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq1_65.5	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq1_65.5	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq1_65.5	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq1_65.5	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq1_65.5	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq1_65.5	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq1_65.5	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq1_65.5	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq1_65.5	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq1_65.5	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq1_65.5	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq1_65.5	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq1_65.5	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq1_65.5	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq1_65.5	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq1_65.5	46	46	+	nonrepeat	PGGB	454	456	3	
+seq1_65.5	47	47	+	nonrepeat	PGGB	457	462	6	
+seq1_65.5	48	48	+	nonrepeat	PGGB	463	482	20	
+seq1_65.5	49	50	+	nonrepeat	PGGB	483	483	1	
+seq1_65.5	50	51	+	nonrepeat	PGGB	484	629	146	
+seq1_65.5	51	52	+	nonrepeat	PGGB	630	630	1	
+seq1_65.5	52	54	+	nonrepeat	PGGB	631	687	57	
+seq1_65.5	53	56	+	nonrepeat	PGGB	688	688	1	
+seq1_65.5	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq1_65.5	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq1_65.5	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq1_65.5	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq1_65.5	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq1_65.5	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq1_65.5	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq1_65.5	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq1_65.5	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq1_65.5	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq1_65.5	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq1_65.5	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq1_65.5	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq1_65.5	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq1_65.5	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq1_65.5	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq1_65.5	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq1_65.5	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq1_65.5	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq1_65.5	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq1_65.5	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq2_161.5	1	1	+	nonrepeat	PGGB	1	54	54	
+seq2_161.5	2	3	+	nonrepeat	PGGB	55	55	1	
+seq2_161.5	3	4	+	nonrepeat	PGGB	56	225	170	
+seq2_161.5	4	5	+	nonrepeat	PGGB	226	226	1	
+seq2_161.5	5	7	+	nonrepeat	PGGB	227	235	9	
+seq2_161.5	6	8	+	nonrepeat	PGGB	236	236	1	
+seq2_161.5	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq2_161.5	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq2_161.5	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq2_161.5	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq2_161.5	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq2_161.5	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq2_161.5	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq2_161.5	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq2_161.5	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq2_161.5	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq2_161.5	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq2_161.5	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq2_161.5	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq2_161.5	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq2_161.5	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq2_161.5	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq2_161.5	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq2_161.5	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq2_161.5	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq2_161.5	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq2_161.5	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq2_161.5	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq2_161.5	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq2_161.5	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq2_161.5	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq2_161.5	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq2_161.5	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq2_161.5	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq2_161.5	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq2_161.5	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq2_161.5	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq2_161.5	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq2_161.5	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq2_161.5	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq2_161.5	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq2_161.5	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq2_161.5	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq2_161.5	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq2_161.5	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq2_161.5	46	46	+	nonrepeat	PGGB	457	459	3	
+seq2_161.5	47	47	+	nonrepeat	PGGB	460	465	6	
+seq2_161.5	48	48	+	nonrepeat	PGGB	466	485	20	
+seq2_161.5	49	49	+	nonrepeat	PGGB	486	486	1	
+seq2_161.5	50	51	+	nonrepeat	PGGB	487	632	146	
+seq2_161.5	51	52	+	nonrepeat	PGGB	633	633	1	
+seq2_161.5	52	54	+	nonrepeat	PGGB	634	690	57	
+seq2_161.5	53	56	+	nonrepeat	PGGB	691	691	1	
+seq2_161.5	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq2_161.5	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq2_161.5	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq2_161.5	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq2_161.5	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq2_161.5	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq2_161.5	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq2_161.5	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq2_161.5	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq2_161.5	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq2_161.5	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq2_161.5	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq2_161.5	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq2_161.5	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq2_161.5	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq2_161.5	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq2_161.5	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq2_161.5	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq2_161.5	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq2_161.5	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq2_161.5	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq3_107.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq3_107.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq3_107.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq3_107.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq3_107.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq3_107.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq3_107.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq3_107.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq3_107.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq3_107.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq3_107.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq3_107.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq3_107.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq3_107.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq3_107.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq3_107.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq3_107.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq3_107.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq3_107.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq3_107.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq3_107.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq3_107.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq3_107.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq3_107.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq3_107.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq3_107.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq3_107.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq3_107.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq3_107.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq3_107.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq3_107.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq3_107.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq3_107.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq3_107.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq3_107.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq3_107.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq3_107.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq3_107.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq3_107.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq3_107.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq3_107.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq3_107.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq3_107.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq3_107.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq3_107.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq3_107.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq3_107.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq3_107.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq3_107.0	49	49	+	nonrepeat	PGGB	483	483	1	
+seq3_107.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq3_107.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq3_107.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq3_107.0	53	56	+	nonrepeat	PGGB	688	688	1	
+seq3_107.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq3_107.0	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq3_107.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq3_107.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq3_107.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq3_107.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq3_107.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq3_107.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq3_107.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq3_107.0	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq3_107.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq3_107.0	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq3_107.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq3_107.0	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq3_107.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq3_107.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq3_107.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq3_107.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq3_107.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq3_107.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq3_107.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq4_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq4_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq4_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq4_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq4_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq4_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq4_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq4_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq4_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq4_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq4_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq4_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq4_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq4_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq4_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq4_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq4_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq4_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq4_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq4_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq4_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq4_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq4_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq4_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq4_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq4_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq4_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq4_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq4_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq4_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq4_1.0	31	RA_024_CAG_27	+	repeat	MOTIF	319	321	3	CAG
+seq4_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq4_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq4_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq4_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq4_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq4_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq4_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq4_1.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq4_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq4_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq4_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq4_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq4_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq4_1.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq4_1.0	46	47	+	nonrepeat	PGGB	457	462	6	
+seq4_1.0	47	48	+	nonrepeat	PGGB	463	482	20	
+seq4_1.0	48	49	+	nonrepeat	PGGB	483	483	1	
+seq4_1.0	49	51	+	nonrepeat	PGGB	484	629	146	
+seq4_1.0	50	52	+	nonrepeat	PGGB	630	630	1	
+seq4_1.0	51	54	+	nonrepeat	PGGB	631	687	57	
+seq4_1.0	52	56	+	nonrepeat	PGGB	688	688	1	
+seq4_1.0	53	57	+	nonrepeat	PGGB	689	1001	313	
+seq4_1.0	54	58	+	nonrepeat	PGGB	1002	1002	1	
+seq4_1.0	55	60	+	nonrepeat	PGGB	1003	1082	80	
+seq4_1.0	56	62	+	nonrepeat	PGGB	1083	1083	1	
+seq4_1.0	57	63	+	nonrepeat	PGGB	1084	1238	155	
+seq4_1.0	58	64	+	nonrepeat	PGGB	1239	1239	1	
+seq4_1.0	59	66	+	nonrepeat	PGGB	1240	1265	26	
+seq4_1.0	60	67	+	nonrepeat	PGGB	1266	1266	1	
+seq4_1.0	61	69	+	nonrepeat	PGGB	1267	1499	233	
+seq4_1.0	62	70	+	nonrepeat	PGGB	1500	1500	1	
+seq4_1.0	63	72	+	nonrepeat	PGGB	1501	1939	439	
+seq4_1.0	64	73	+	nonrepeat	PGGB	1940	1940	1	
+seq4_1.0	65	75	+	nonrepeat	PGGB	1941	2024	84	
+seq4_1.0	66	76	+	nonrepeat	PGGB	2025	2025	1	
+seq4_1.0	67	78	+	nonrepeat	PGGB	2026	2036	11	
+seq4_1.0	68	79	+	nonrepeat	PGGB	2037	2037	1	
+seq4_1.0	69	81	+	nonrepeat	PGGB	2038	2267	230	
+seq4_1.0	70	82	+	nonrepeat	PGGB	2268	2268	1	
+seq4_1.0	71	84	+	nonrepeat	PGGB	2269	2300	32	
+seq4_1.0	72	85	+	nonrepeat	PGGB	2301	2301	1	
+seq4_1.0	73	87	+	nonrepeat	PGGB	2302	2385	84	
+seq5_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq5_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq5_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq5_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq5_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq5_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq5_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq5_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq5_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq5_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq5_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq5_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq5_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq5_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq5_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq5_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq5_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq5_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq5_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq5_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq5_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq5_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq5_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq5_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq5_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq5_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq5_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq5_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq5_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq5_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq5_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq5_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq5_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq5_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq5_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq5_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq5_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq5_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq5_1.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq5_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq5_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq5_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq5_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq5_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq5_1.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq5_1.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq5_1.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq5_1.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq5_1.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq5_1.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq5_1.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq5_1.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq5_1.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq5_1.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq5_1.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq5_1.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq5_1.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq5_1.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq5_1.0	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq5_1.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq5_1.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq5_1.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq5_1.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq5_1.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq5_1.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq5_1.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq5_1.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq5_1.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq5_1.0	69	80	+	nonrepeat	PGGB	2040	2040	1	
+seq5_1.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq5_1.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq5_1.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq5_1.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq5_1.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq6_32.5	1	1	+	nonrepeat	PGGB	1	54	54	
+seq6_32.5	2	3	+	nonrepeat	PGGB	55	55	1	
+seq6_32.5	3	4	+	nonrepeat	PGGB	56	225	170	
+seq6_32.5	4	5	+	nonrepeat	PGGB	226	226	1	
+seq6_32.5	5	7	+	nonrepeat	PGGB	227	235	9	
+seq6_32.5	6	8	+	nonrepeat	PGGB	236	236	1	
+seq6_32.5	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq6_32.5	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq6_32.5	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq6_32.5	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq6_32.5	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq6_32.5	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq6_32.5	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq6_32.5	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq6_32.5	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq6_32.5	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq6_32.5	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq6_32.5	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq6_32.5	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq6_32.5	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq6_32.5	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq6_32.5	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq6_32.5	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq6_32.5	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq6_32.5	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq6_32.5	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq6_32.5	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq6_32.5	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq6_32.5	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq6_32.5	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq6_32.5	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq6_32.5	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq6_32.5	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq6_32.5	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq6_32.5	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq6_32.5	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq6_32.5	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq6_32.5	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq6_32.5	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq6_32.5	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq6_32.5	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq6_32.5	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq6_32.5	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq6_32.5	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq6_32.5	45	PGGB_SPLIT_42_plus_361_459	+	boundary	PGGB_SPLIT	361	459	99	
+seq6_32.5	46	46	+	nonrepeat	PGGB	460	462	3	
+seq6_32.5	47	47	+	nonrepeat	PGGB	463	468	6	
+seq6_32.5	48	48	+	nonrepeat	PGGB	469	488	20	
+seq6_32.5	49	49	+	nonrepeat	PGGB	489	489	1	
+seq6_32.5	50	51	+	nonrepeat	PGGB	490	635	146	
+seq6_32.5	51	52	+	nonrepeat	PGGB	636	636	1	
+seq6_32.5	52	54	+	nonrepeat	PGGB	637	693	57	
+seq6_32.5	53	56	+	nonrepeat	PGGB	694	694	1	
+seq6_32.5	54	57	+	nonrepeat	PGGB	695	1007	313	
+seq6_32.5	55	58	+	nonrepeat	PGGB	1008	1008	1	
+seq6_32.5	56	60	+	nonrepeat	PGGB	1009	1088	80	
+seq6_32.5	57	62	+	nonrepeat	PGGB	1089	1089	1	
+seq6_32.5	58	63	+	nonrepeat	PGGB	1090	1244	155	
+seq6_32.5	59	64	+	nonrepeat	PGGB	1245	1245	1	
+seq6_32.5	60	66	+	nonrepeat	PGGB	1246	1271	26	
+seq6_32.5	61	67	+	nonrepeat	PGGB	1272	1272	1	
+seq6_32.5	62	69	+	nonrepeat	PGGB	1273	1505	233	
+seq6_32.5	63	70	+	nonrepeat	PGGB	1506	1506	1	
+seq6_32.5	64	72	+	nonrepeat	PGGB	1507	1945	439	
+seq6_32.5	65	73	+	nonrepeat	PGGB	1946	1946	1	
+seq6_32.5	66	75	+	nonrepeat	PGGB	1947	2030	84	
+seq6_32.5	67	76	+	nonrepeat	PGGB	2031	2031	1	
+seq6_32.5	68	78	+	nonrepeat	PGGB	2032	2042	11	
+seq6_32.5	69	79	+	nonrepeat	PGGB	2043	2043	1	
+seq6_32.5	70	81	+	nonrepeat	PGGB	2044	2273	230	
+seq6_32.5	71	82	+	nonrepeat	PGGB	2274	2274	1	
+seq6_32.5	72	84	+	nonrepeat	PGGB	2275	2306	32	
+seq6_32.5	73	85	+	nonrepeat	PGGB	2307	2307	1	
+seq6_32.5	74	87	+	nonrepeat	PGGB	2308	2391	84	
+seq7_0.5	1	1	+	nonrepeat	PGGB	1	54	54	
+seq7_0.5	2	3	+	nonrepeat	PGGB	55	55	1	
+seq7_0.5	3	4	+	nonrepeat	PGGB	56	225	170	
+seq7_0.5	4	5	+	nonrepeat	PGGB	226	226	1	
+seq7_0.5	5	7	+	nonrepeat	PGGB	227	235	9	
+seq7_0.5	6	8	+	nonrepeat	PGGB	236	236	1	
+seq7_0.5	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq7_0.5	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq7_0.5	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq7_0.5	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq7_0.5	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq7_0.5	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq7_0.5	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq7_0.5	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq7_0.5	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq7_0.5	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq7_0.5	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq7_0.5	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq7_0.5	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq7_0.5	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq7_0.5	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq7_0.5	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq7_0.5	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq7_0.5	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq7_0.5	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq7_0.5	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq7_0.5	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq7_0.5	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq7_0.5	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq7_0.5	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq7_0.5	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq7_0.5	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq7_0.5	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq7_0.5	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq7_0.5	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq7_0.5	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq7_0.5	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq7_0.5	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq7_0.5	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq7_0.5	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq7_0.5	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq7_0.5	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq7_0.5	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq7_0.5	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq7_0.5	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq7_0.5	46	46	+	nonrepeat	PGGB	457	459	3	
+seq7_0.5	47	47	+	nonrepeat	PGGB	460	465	6	
+seq7_0.5	48	48	+	nonrepeat	PGGB	466	485	20	
+seq7_0.5	49	49	+	nonrepeat	PGGB	486	486	1	
+seq7_0.5	50	51	+	nonrepeat	PGGB	487	632	146	
+seq7_0.5	51	52	+	nonrepeat	PGGB	633	633	1	
+seq7_0.5	52	54	+	nonrepeat	PGGB	634	690	57	
+seq7_0.5	53	56	+	nonrepeat	PGGB	691	691	1	
+seq7_0.5	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq7_0.5	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq7_0.5	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq7_0.5	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq7_0.5	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq7_0.5	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq7_0.5	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq7_0.5	61	68	+	nonrepeat	PGGB	1269	1269	1	
+seq7_0.5	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq7_0.5	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq7_0.5	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq7_0.5	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq7_0.5	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq7_0.5	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq7_0.5	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq7_0.5	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq7_0.5	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq7_0.5	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq7_0.5	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq7_0.5	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq7_0.5	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq8_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq8_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq8_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq8_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq8_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq8_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq8_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq8_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq8_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq8_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq8_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq8_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq8_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq8_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq8_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq8_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq8_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq8_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq8_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq8_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq8_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq8_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq8_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq8_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq8_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq8_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq8_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq8_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq8_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq8_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq8_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq8_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq8_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq8_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq8_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq8_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq8_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq8_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq8_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq8_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq8_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq8_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq8_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq8_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq8_1.0	45	34	+	nonrepeat	PGGB	361	362	2	
+seq8_1.0	46	35	+	nonrepeat	PGGB	363	363	1	
+seq8_1.0	47	37	+	nonrepeat	PGGB	364	366	3	
+seq8_1.0	48	38	+	nonrepeat	PGGB	367	369	3	
+seq8_1.0	49	39	+	nonrepeat	PGGB	370	371	2	
+seq8_1.0	50	41	+	nonrepeat	PGGB	372	372	1	
+seq8_1.0	51	42	+	nonrepeat	PGGB	373	480	108	
+seq8_1.0	52	46	+	nonrepeat	PGGB	481	483	3	
+seq8_1.0	53	47	+	nonrepeat	PGGB	484	489	6	
+seq8_1.0	54	48	+	nonrepeat	PGGB	490	509	20	
+seq8_1.0	55	49	+	nonrepeat	PGGB	510	510	1	
+seq8_1.0	56	51	+	nonrepeat	PGGB	511	656	146	
+seq8_1.0	57	52	+	nonrepeat	PGGB	657	657	1	
+seq8_1.0	58	54	+	nonrepeat	PGGB	658	714	57	
+seq8_1.0	59	56	+	nonrepeat	PGGB	715	715	1	
+seq8_1.0	60	57	+	nonrepeat	PGGB	716	1028	313	
+seq8_1.0	61	58	+	nonrepeat	PGGB	1029	1029	1	
+seq8_1.0	62	60	+	nonrepeat	PGGB	1030	1109	80	
+seq8_1.0	63	62	+	nonrepeat	PGGB	1110	1110	1	
+seq8_1.0	64	63	+	nonrepeat	PGGB	1111	1265	155	
+seq8_1.0	65	65	+	nonrepeat	PGGB	1266	1266	1	
+seq8_1.0	66	66	+	nonrepeat	PGGB	1267	1292	26	
+seq8_1.0	67	67	+	nonrepeat	PGGB	1293	1293	1	
+seq8_1.0	68	69	+	nonrepeat	PGGB	1294	1526	233	
+seq8_1.0	69	70	+	nonrepeat	PGGB	1527	1527	1	
+seq8_1.0	70	72	+	nonrepeat	PGGB	1528	1966	439	
+seq8_1.0	71	73	+	nonrepeat	PGGB	1967	1967	1	
+seq8_1.0	72	75	+	nonrepeat	PGGB	1968	2051	84	
+seq8_1.0	73	76	+	nonrepeat	PGGB	2052	2052	1	
+seq8_1.0	74	78	+	nonrepeat	PGGB	2053	2063	11	
+seq8_1.0	75	79	+	nonrepeat	PGGB	2064	2064	1	
+seq8_1.0	76	81	+	nonrepeat	PGGB	2065	2294	230	
+seq8_1.0	77	82	+	nonrepeat	PGGB	2295	2295	1	
+seq8_1.0	78	84	+	nonrepeat	PGGB	2296	2327	32	
+seq8_1.0	79	85	+	nonrepeat	PGGB	2328	2328	1	
+seq8_1.0	80	87	+	nonrepeat	PGGB	2329	2412	84	
+seq9_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq9_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq9_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq9_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq9_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq9_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq9_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq9_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq9_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq9_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq9_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq9_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq9_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq9_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq9_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq9_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq9_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq9_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq9_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq9_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq9_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq9_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq9_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq9_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq9_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq9_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq9_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq9_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq9_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq9_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq9_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq9_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq9_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq9_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq9_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq9_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq9_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq9_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq9_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq9_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq9_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq9_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq9_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq9_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq9_1.0	45	PGGB_SPLIT_42_plus_361_450	+	boundary	PGGB_SPLIT	361	450	90	
+seq9_1.0	46	46	+	nonrepeat	PGGB	451	453	3	
+seq9_1.0	47	47	+	nonrepeat	PGGB	454	459	6	
+seq9_1.0	48	48	+	nonrepeat	PGGB	460	479	20	
+seq9_1.0	49	50	+	nonrepeat	PGGB	480	480	1	
+seq9_1.0	50	51	+	nonrepeat	PGGB	481	626	146	
+seq9_1.0	51	52	+	nonrepeat	PGGB	627	627	1	
+seq9_1.0	52	54	+	nonrepeat	PGGB	628	684	57	
+seq9_1.0	53	56	+	nonrepeat	PGGB	685	685	1	
+seq9_1.0	54	57	+	nonrepeat	PGGB	686	998	313	
+seq9_1.0	55	58	+	nonrepeat	PGGB	999	999	1	
+seq9_1.0	56	60	+	nonrepeat	PGGB	1000	1079	80	
+seq9_1.0	57	62	+	nonrepeat	PGGB	1080	1080	1	
+seq9_1.0	58	63	+	nonrepeat	PGGB	1081	1235	155	
+seq9_1.0	59	64	+	nonrepeat	PGGB	1236	1236	1	
+seq9_1.0	60	66	+	nonrepeat	PGGB	1237	1262	26	
+seq9_1.0	61	67	+	nonrepeat	PGGB	1263	1263	1	
+seq9_1.0	62	69	+	nonrepeat	PGGB	1264	1496	233	
+seq9_1.0	63	70	+	nonrepeat	PGGB	1497	1497	1	
+seq9_1.0	64	72	+	nonrepeat	PGGB	1498	1936	439	
+seq9_1.0	65	73	+	nonrepeat	PGGB	1937	1937	1	
+seq9_1.0	66	75	+	nonrepeat	PGGB	1938	2021	84	
+seq9_1.0	67	76	+	nonrepeat	PGGB	2022	2022	1	
+seq9_1.0	68	78	+	nonrepeat	PGGB	2023	2033	11	
+seq9_1.0	69	79	+	nonrepeat	PGGB	2034	2034	1	
+seq9_1.0	70	81	+	nonrepeat	PGGB	2035	2264	230	
+seq9_1.0	71	82	+	nonrepeat	PGGB	2265	2265	1	
+seq9_1.0	72	84	+	nonrepeat	PGGB	2266	2297	32	
+seq9_1.0	73	85	+	nonrepeat	PGGB	2298	2298	1	
+seq9_1.0	74	87	+	nonrepeat	PGGB	2299	2382	84	
+seq10_14.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq10_14.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq10_14.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq10_14.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq10_14.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq10_14.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq10_14.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq10_14.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq10_14.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq10_14.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq10_14.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq10_14.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq10_14.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq10_14.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq10_14.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq10_14.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq10_14.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq10_14.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq10_14.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq10_14.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq10_14.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq10_14.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq10_14.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq10_14.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq10_14.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq10_14.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq10_14.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq10_14.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq10_14.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq10_14.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq10_14.0	31	RA_025_CAG_28	+	repeat	MOTIF	319	321	3	CAG
+seq10_14.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq10_14.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq10_14.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq10_14.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq10_14.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq10_14.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq10_14.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq10_14.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq10_14.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq10_14.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq10_14.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq10_14.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq10_14.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq10_14.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq10_14.0	46	47	+	nonrepeat	PGGB	454	459	6	
+seq10_14.0	47	48	+	nonrepeat	PGGB	460	479	20	
+seq10_14.0	48	49	+	nonrepeat	PGGB	480	480	1	
+seq10_14.0	49	51	+	nonrepeat	PGGB	481	626	146	
+seq10_14.0	50	52	+	nonrepeat	PGGB	627	627	1	
+seq10_14.0	51	54	+	nonrepeat	PGGB	628	684	57	
+seq10_14.0	52	56	+	nonrepeat	PGGB	685	685	1	
+seq10_14.0	53	57	+	nonrepeat	PGGB	686	998	313	
+seq10_14.0	54	58	+	nonrepeat	PGGB	999	999	1	
+seq10_14.0	55	60	+	nonrepeat	PGGB	1000	1079	80	
+seq10_14.0	56	62	+	nonrepeat	PGGB	1080	1080	1	
+seq10_14.0	57	63	+	nonrepeat	PGGB	1081	1235	155	
+seq10_14.0	58	64	+	nonrepeat	PGGB	1236	1236	1	
+seq10_14.0	59	66	+	nonrepeat	PGGB	1237	1262	26	
+seq10_14.0	60	67	+	nonrepeat	PGGB	1263	1263	1	
+seq10_14.0	61	69	+	nonrepeat	PGGB	1264	1496	233	
+seq10_14.0	62	70	+	nonrepeat	PGGB	1497	1497	1	
+seq10_14.0	63	72	+	nonrepeat	PGGB	1498	1936	439	
+seq10_14.0	64	73	+	nonrepeat	PGGB	1937	1937	1	
+seq10_14.0	65	75	+	nonrepeat	PGGB	1938	2021	84	
+seq10_14.0	66	76	+	nonrepeat	PGGB	2022	2022	1	
+seq10_14.0	67	78	+	nonrepeat	PGGB	2023	2033	11	
+seq10_14.0	68	79	+	nonrepeat	PGGB	2034	2034	1	
+seq10_14.0	69	81	+	nonrepeat	PGGB	2035	2264	230	
+seq10_14.0	70	82	+	nonrepeat	PGGB	2265	2265	1	
+seq10_14.0	71	84	+	nonrepeat	PGGB	2266	2297	32	
+seq10_14.0	72	85	+	nonrepeat	PGGB	2298	2298	1	
+seq10_14.0	73	87	+	nonrepeat	PGGB	2299	2382	84	
+seq11_3.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq11_3.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq11_3.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq11_3.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq11_3.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq11_3.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq11_3.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq11_3.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq11_3.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq11_3.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq11_3.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq11_3.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq11_3.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq11_3.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq11_3.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq11_3.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq11_3.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq11_3.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq11_3.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq11_3.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq11_3.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq11_3.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq11_3.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq11_3.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq11_3.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq11_3.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq11_3.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq11_3.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq11_3.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq11_3.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq11_3.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq11_3.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq11_3.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq11_3.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq11_3.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq11_3.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq11_3.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq11_3.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq11_3.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq11_3.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq11_3.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq11_3.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq11_3.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq11_3.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq11_3.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq11_3.0	46	43	+	nonrepeat	PGGB	454	456	3	
+seq11_3.0	47	44	+	nonrepeat	PGGB	457	459	3	
+seq11_3.0	48	45	+	nonrepeat	PGGB	460	465	6	
+seq11_3.0	49	46	+	nonrepeat	PGGB	466	468	3	
+seq11_3.0	50	47	+	nonrepeat	PGGB	469	474	6	
+seq11_3.0	51	48	+	nonrepeat	PGGB	475	494	20	
+seq11_3.0	52	49	+	nonrepeat	PGGB	495	495	1	
+seq11_3.0	53	51	+	nonrepeat	PGGB	496	641	146	
+seq11_3.0	54	52	+	nonrepeat	PGGB	642	642	1	
+seq11_3.0	55	54	+	nonrepeat	PGGB	643	699	57	
+seq11_3.0	56	56	+	nonrepeat	PGGB	700	700	1	
+seq11_3.0	57	57	+	nonrepeat	PGGB	701	1013	313	
+seq11_3.0	58	58	+	nonrepeat	PGGB	1014	1014	1	
+seq11_3.0	59	60	+	nonrepeat	PGGB	1015	1094	80	
+seq11_3.0	60	62	+	nonrepeat	PGGB	1095	1095	1	
+seq11_3.0	61	63	+	nonrepeat	PGGB	1096	1250	155	
+seq11_3.0	62	64	+	nonrepeat	PGGB	1251	1251	1	
+seq11_3.0	63	66	+	nonrepeat	PGGB	1252	1277	26	
+seq11_3.0	64	67	+	nonrepeat	PGGB	1278	1278	1	
+seq11_3.0	65	69	+	nonrepeat	PGGB	1279	1511	233	
+seq11_3.0	66	70	+	nonrepeat	PGGB	1512	1512	1	
+seq11_3.0	67	72	+	nonrepeat	PGGB	1513	1951	439	
+seq11_3.0	68	73	+	nonrepeat	PGGB	1952	1952	1	
+seq11_3.0	69	75	+	nonrepeat	PGGB	1953	2036	84	
+seq11_3.0	70	76	+	nonrepeat	PGGB	2037	2037	1	
+seq11_3.0	71	78	+	nonrepeat	PGGB	2038	2048	11	
+seq11_3.0	72	79	+	nonrepeat	PGGB	2049	2049	1	
+seq11_3.0	73	81	+	nonrepeat	PGGB	2050	2279	230	
+seq11_3.0	74	82	+	nonrepeat	PGGB	2280	2280	1	
+seq11_3.0	75	84	+	nonrepeat	PGGB	2281	2312	32	
+seq11_3.0	76	85	+	nonrepeat	PGGB	2313	2313	1	
+seq11_3.0	77	87	+	nonrepeat	PGGB	2314	2397	84	
+seq12_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq12_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq12_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq12_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq12_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq12_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq12_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq12_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq12_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq12_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq12_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq12_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq12_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq12_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq12_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq12_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq12_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq12_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq12_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq12_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq12_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq12_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq12_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq12_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq12_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq12_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq12_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq12_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq12_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq12_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq12_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq12_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq12_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq12_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq12_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq12_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq12_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq12_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq12_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq12_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq12_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq12_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq12_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq12_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq12_1.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq12_1.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq12_1.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq12_1.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq12_1.0	49	49	+	nonrepeat	PGGB	483	483	1	
+seq12_1.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq12_1.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq12_1.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq12_1.0	53	56	+	nonrepeat	PGGB	688	688	1	
+seq12_1.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq12_1.0	55	59	+	nonrepeat	PGGB	1002	1002	1	
+seq12_1.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq12_1.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq12_1.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq12_1.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq12_1.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq12_1.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq12_1.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq12_1.0	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq12_1.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq12_1.0	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq12_1.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq12_1.0	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq12_1.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq12_1.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq12_1.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq12_1.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq12_1.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq12_1.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq12_1.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq13_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq13_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq13_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq13_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq13_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq13_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq13_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq13_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq13_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq13_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq13_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq13_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq13_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq13_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq13_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq13_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq13_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq13_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq13_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq13_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq13_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq13_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq13_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq13_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq13_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq13_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq13_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq13_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq13_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq13_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq13_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq13_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq13_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq13_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq13_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq13_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq13_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq13_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq13_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq13_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq13_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq13_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq13_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq13_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq13_1.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq13_1.0	46	44	+	nonrepeat	PGGB	454	456	3	
+seq13_1.0	47	46	+	nonrepeat	PGGB	457	459	3	
+seq13_1.0	48	47	+	nonrepeat	PGGB	460	465	6	
+seq13_1.0	49	48	+	nonrepeat	PGGB	466	485	20	
+seq13_1.0	50	50	+	nonrepeat	PGGB	486	486	1	
+seq13_1.0	51	51	+	nonrepeat	PGGB	487	632	146	
+seq13_1.0	52	52	+	nonrepeat	PGGB	633	633	1	
+seq13_1.0	53	54	+	nonrepeat	PGGB	634	690	57	
+seq13_1.0	54	56	+	nonrepeat	PGGB	691	691	1	
+seq13_1.0	55	57	+	nonrepeat	PGGB	692	1004	313	
+seq13_1.0	56	58	+	nonrepeat	PGGB	1005	1005	1	
+seq13_1.0	57	60	+	nonrepeat	PGGB	1006	1085	80	
+seq13_1.0	58	62	+	nonrepeat	PGGB	1086	1086	1	
+seq13_1.0	59	63	+	nonrepeat	PGGB	1087	1241	155	
+seq13_1.0	60	64	+	nonrepeat	PGGB	1242	1242	1	
+seq13_1.0	61	66	+	nonrepeat	PGGB	1243	1268	26	
+seq13_1.0	62	67	+	nonrepeat	PGGB	1269	1269	1	
+seq13_1.0	63	69	+	nonrepeat	PGGB	1270	1502	233	
+seq13_1.0	64	70	+	nonrepeat	PGGB	1503	1503	1	
+seq13_1.0	65	72	+	nonrepeat	PGGB	1504	1942	439	
+seq13_1.0	66	73	+	nonrepeat	PGGB	1943	1943	1	
+seq13_1.0	67	75	+	nonrepeat	PGGB	1944	2027	84	
+seq13_1.0	68	76	+	nonrepeat	PGGB	2028	2028	1	
+seq13_1.0	69	78	+	nonrepeat	PGGB	2029	2039	11	
+seq13_1.0	70	79	+	nonrepeat	PGGB	2040	2040	1	
+seq13_1.0	71	81	+	nonrepeat	PGGB	2041	2270	230	
+seq13_1.0	72	82	+	nonrepeat	PGGB	2271	2271	1	
+seq13_1.0	73	84	+	nonrepeat	PGGB	2272	2303	32	
+seq13_1.0	74	85	+	nonrepeat	PGGB	2304	2304	1	
+seq13_1.0	75	87	+	nonrepeat	PGGB	2305	2388	84	
+seq14_4.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq14_4.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq14_4.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq14_4.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq14_4.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq14_4.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq14_4.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq14_4.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq14_4.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq14_4.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq14_4.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq14_4.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq14_4.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq14_4.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq14_4.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq14_4.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq14_4.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq14_4.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq14_4.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq14_4.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq14_4.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq14_4.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq14_4.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq14_4.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq14_4.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq14_4.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq14_4.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq14_4.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq14_4.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq14_4.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq14_4.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq14_4.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq14_4.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq14_4.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq14_4.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq14_4.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq14_4.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq14_4.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq14_4.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq14_4.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq14_4.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq14_4.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq14_4.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq14_4.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq14_4.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq14_4.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq14_4.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq14_4.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq14_4.0	49	49	+	nonrepeat	PGGB	483	483	1	
+seq14_4.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq14_4.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq14_4.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq14_4.0	53	56	+	nonrepeat	PGGB	688	688	1	
+seq14_4.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq14_4.0	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq14_4.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq14_4.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq14_4.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq14_4.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq14_4.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq14_4.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq14_4.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq14_4.0	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq14_4.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq14_4.0	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq14_4.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq14_4.0	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq14_4.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq14_4.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq14_4.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq14_4.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq14_4.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq14_4.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq14_4.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq15_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq15_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq15_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq15_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq15_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq15_1.0	6	9	+	nonrepeat	PGGB	236	236	1	
+seq15_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq15_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq15_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq15_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq15_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq15_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq15_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq15_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq15_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq15_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq15_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq15_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq15_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq15_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq15_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq15_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq15_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq15_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq15_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq15_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq15_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq15_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq15_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq15_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq15_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq15_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq15_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq15_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq15_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq15_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq15_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq15_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq15_1.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq15_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq15_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq15_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq15_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq15_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq15_1.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq15_1.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq15_1.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq15_1.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq15_1.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq15_1.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq15_1.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq15_1.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq15_1.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq15_1.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq15_1.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq15_1.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq15_1.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq15_1.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq15_1.0	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq15_1.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq15_1.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq15_1.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq15_1.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq15_1.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq15_1.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq15_1.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq15_1.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq15_1.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq15_1.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq15_1.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq15_1.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq15_1.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq15_1.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq15_1.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq16_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq16_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq16_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq16_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq16_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq16_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq16_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq16_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq16_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq16_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq16_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq16_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq16_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq16_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq16_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq16_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq16_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq16_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq16_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq16_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq16_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq16_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq16_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq16_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq16_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq16_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq16_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq16_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq16_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq16_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq16_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq16_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq16_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq16_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq16_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq16_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq16_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq16_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq16_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq16_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq16_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq16_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq16_1.0	43	RA_039_CAA_46	+	repeat	MOTIF	355	357	3	CAA
+seq16_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq16_1.0	45	42	+	nonrepeat	PGGB	361	468	108	
+seq16_1.0	46	43	+	nonrepeat	PGGB	469	471	3	
+seq16_1.0	47	44	+	nonrepeat	PGGB	472	474	3	
+seq16_1.0	48	46	+	nonrepeat	PGGB	475	477	3	
+seq16_1.0	49	47	+	nonrepeat	PGGB	478	483	6	
+seq16_1.0	50	48	+	nonrepeat	PGGB	484	503	20	
+seq16_1.0	51	49	+	nonrepeat	PGGB	504	504	1	
+seq16_1.0	52	51	+	nonrepeat	PGGB	505	650	146	
+seq16_1.0	53	52	+	nonrepeat	PGGB	651	651	1	
+seq16_1.0	54	54	+	nonrepeat	PGGB	652	708	57	
+seq16_1.0	55	56	+	nonrepeat	PGGB	709	709	1	
+seq16_1.0	56	57	+	nonrepeat	PGGB	710	1022	313	
+seq16_1.0	57	58	+	nonrepeat	PGGB	1023	1023	1	
+seq16_1.0	58	60	+	nonrepeat	PGGB	1024	1103	80	
+seq16_1.0	59	62	+	nonrepeat	PGGB	1104	1104	1	
+seq16_1.0	60	63	+	nonrepeat	PGGB	1105	1259	155	
+seq16_1.0	61	65	+	nonrepeat	PGGB	1260	1260	1	
+seq16_1.0	62	66	+	nonrepeat	PGGB	1261	1286	26	
+seq16_1.0	63	67	+	nonrepeat	PGGB	1287	1287	1	
+seq16_1.0	64	69	+	nonrepeat	PGGB	1288	1520	233	
+seq16_1.0	65	70	+	nonrepeat	PGGB	1521	1521	1	
+seq16_1.0	66	72	+	nonrepeat	PGGB	1522	1960	439	
+seq16_1.0	67	73	+	nonrepeat	PGGB	1961	1961	1	
+seq16_1.0	68	75	+	nonrepeat	PGGB	1962	2045	84	
+seq16_1.0	69	76	+	nonrepeat	PGGB	2046	2046	1	
+seq16_1.0	70	78	+	nonrepeat	PGGB	2047	2057	11	
+seq16_1.0	71	79	+	nonrepeat	PGGB	2058	2058	1	
+seq16_1.0	72	81	+	nonrepeat	PGGB	2059	2288	230	
+seq16_1.0	73	82	+	nonrepeat	PGGB	2289	2289	1	
+seq16_1.0	74	84	+	nonrepeat	PGGB	2290	2321	32	
+seq16_1.0	75	85	+	nonrepeat	PGGB	2322	2322	1	
+seq16_1.0	76	87	+	nonrepeat	PGGB	2323	2406	84	
+seq17_3.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq17_3.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq17_3.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq17_3.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq17_3.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq17_3.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq17_3.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq17_3.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq17_3.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq17_3.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq17_3.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq17_3.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq17_3.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq17_3.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq17_3.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq17_3.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq17_3.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq17_3.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq17_3.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq17_3.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq17_3.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq17_3.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq17_3.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq17_3.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq17_3.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq17_3.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq17_3.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq17_3.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq17_3.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq17_3.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq17_3.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq17_3.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq17_3.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq17_3.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq17_3.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq17_3.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq17_3.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq17_3.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq17_3.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq17_3.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq17_3.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq17_3.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq17_3.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq17_3.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq17_3.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq17_3.0	46	48	+	nonrepeat	PGGB	454	473	20	
+seq17_3.0	47	49	+	nonrepeat	PGGB	474	474	1	
+seq17_3.0	48	51	+	nonrepeat	PGGB	475	620	146	
+seq17_3.0	49	52	+	nonrepeat	PGGB	621	621	1	
+seq17_3.0	50	54	+	nonrepeat	PGGB	622	678	57	
+seq17_3.0	51	56	+	nonrepeat	PGGB	679	679	1	
+seq17_3.0	52	57	+	nonrepeat	PGGB	680	992	313	
+seq17_3.0	53	58	+	nonrepeat	PGGB	993	993	1	
+seq17_3.0	54	60	+	nonrepeat	PGGB	994	1073	80	
+seq17_3.0	55	62	+	nonrepeat	PGGB	1074	1074	1	
+seq17_3.0	56	63	+	nonrepeat	PGGB	1075	1229	155	
+seq17_3.0	57	64	+	nonrepeat	PGGB	1230	1230	1	
+seq17_3.0	58	66	+	nonrepeat	PGGB	1231	1256	26	
+seq17_3.0	59	67	+	nonrepeat	PGGB	1257	1257	1	
+seq17_3.0	60	69	+	nonrepeat	PGGB	1258	1490	233	
+seq17_3.0	61	70	+	nonrepeat	PGGB	1491	1491	1	
+seq17_3.0	62	72	+	nonrepeat	PGGB	1492	1930	439	
+seq17_3.0	63	73	+	nonrepeat	PGGB	1931	1931	1	
+seq17_3.0	64	75	+	nonrepeat	PGGB	1932	2015	84	
+seq17_3.0	65	76	+	nonrepeat	PGGB	2016	2016	1	
+seq17_3.0	66	78	+	nonrepeat	PGGB	2017	2027	11	
+seq17_3.0	67	79	+	nonrepeat	PGGB	2028	2028	1	
+seq17_3.0	68	81	+	nonrepeat	PGGB	2029	2258	230	
+seq17_3.0	69	82	+	nonrepeat	PGGB	2259	2259	1	
+seq17_3.0	70	84	+	nonrepeat	PGGB	2260	2291	32	
+seq17_3.0	71	85	+	nonrepeat	PGGB	2292	2292	1	
+seq17_3.0	72	87	+	nonrepeat	PGGB	2293	2376	84	
+seq18_3.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq18_3.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq18_3.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq18_3.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq18_3.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq18_3.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq18_3.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq18_3.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq18_3.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq18_3.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq18_3.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq18_3.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq18_3.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq18_3.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq18_3.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq18_3.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq18_3.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq18_3.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq18_3.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq18_3.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq18_3.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq18_3.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq18_3.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq18_3.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq18_3.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq18_3.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq18_3.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq18_3.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq18_3.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq18_3.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq18_3.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq18_3.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq18_3.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq18_3.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq18_3.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq18_3.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq18_3.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq18_3.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq18_3.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq18_3.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq18_3.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq18_3.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq18_3.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq18_3.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq18_3.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq18_3.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq18_3.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq18_3.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq18_3.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq18_3.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq18_3.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq18_3.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq18_3.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq18_3.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq18_3.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq18_3.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq18_3.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq18_3.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq18_3.0	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq18_3.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq18_3.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq18_3.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq18_3.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq18_3.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq18_3.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq18_3.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq18_3.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq18_3.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq18_3.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq18_3.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq18_3.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq18_3.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq18_3.0	73	86	+	nonrepeat	PGGB	2304	2304	1	
+seq18_3.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq19_13.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq19_13.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq19_13.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq19_13.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq19_13.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq19_13.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq19_13.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq19_13.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq19_13.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq19_13.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq19_13.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq19_13.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq19_13.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq19_13.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq19_13.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq19_13.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq19_13.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq19_13.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq19_13.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq19_13.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq19_13.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq19_13.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq19_13.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq19_13.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq19_13.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq19_13.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq19_13.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq19_13.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq19_13.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq19_13.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq19_13.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq19_13.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq19_13.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq19_13.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq19_13.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq19_13.0	36	RA_029_CAA_34	+	repeat	MOTIF	334	336	3	CAA
+seq19_13.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq19_13.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq19_13.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq19_13.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq19_13.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq19_13.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq19_13.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq19_13.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq19_13.0	45	PGGB_SPLIT_42_plus_361_447	+	boundary	PGGB_SPLIT	361	447	87	
+seq19_13.0	46	46	+	nonrepeat	PGGB	448	450	3	
+seq19_13.0	47	47	+	nonrepeat	PGGB	451	456	6	
+seq19_13.0	48	48	+	nonrepeat	PGGB	457	476	20	
+seq19_13.0	49	49	+	nonrepeat	PGGB	477	477	1	
+seq19_13.0	50	51	+	nonrepeat	PGGB	478	623	146	
+seq19_13.0	51	52	+	nonrepeat	PGGB	624	624	1	
+seq19_13.0	52	54	+	nonrepeat	PGGB	625	681	57	
+seq19_13.0	53	56	+	nonrepeat	PGGB	682	682	1	
+seq19_13.0	54	57	+	nonrepeat	PGGB	683	995	313	
+seq19_13.0	55	58	+	nonrepeat	PGGB	996	996	1	
+seq19_13.0	56	60	+	nonrepeat	PGGB	997	1076	80	
+seq19_13.0	57	62	+	nonrepeat	PGGB	1077	1077	1	
+seq19_13.0	58	63	+	nonrepeat	PGGB	1078	1232	155	
+seq19_13.0	59	64	+	nonrepeat	PGGB	1233	1233	1	
+seq19_13.0	60	66	+	nonrepeat	PGGB	1234	1259	26	
+seq19_13.0	61	67	+	nonrepeat	PGGB	1260	1260	1	
+seq19_13.0	62	69	+	nonrepeat	PGGB	1261	1493	233	
+seq19_13.0	63	70	+	nonrepeat	PGGB	1494	1494	1	
+seq19_13.0	64	72	+	nonrepeat	PGGB	1495	1933	439	
+seq19_13.0	65	73	+	nonrepeat	PGGB	1934	1934	1	
+seq19_13.0	66	75	+	nonrepeat	PGGB	1935	2018	84	
+seq19_13.0	67	76	+	nonrepeat	PGGB	2019	2019	1	
+seq19_13.0	68	78	+	nonrepeat	PGGB	2020	2030	11	
+seq19_13.0	69	79	+	nonrepeat	PGGB	2031	2031	1	
+seq19_13.0	70	81	+	nonrepeat	PGGB	2032	2261	230	
+seq19_13.0	71	82	+	nonrepeat	PGGB	2262	2262	1	
+seq19_13.0	72	84	+	nonrepeat	PGGB	2263	2294	32	
+seq19_13.0	73	85	+	nonrepeat	PGGB	2295	2295	1	
+seq19_13.0	74	87	+	nonrepeat	PGGB	2296	2379	84	
+seq20_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq20_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq20_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq20_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq20_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq20_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq20_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq20_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq20_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq20_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq20_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq20_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq20_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq20_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq20_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq20_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq20_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq20_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq20_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq20_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq20_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq20_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq20_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq20_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq20_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq20_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq20_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq20_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq20_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq20_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq20_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq20_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq20_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq20_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq20_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq20_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq20_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq20_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq20_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq20_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq20_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq20_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq20_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq20_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq20_1.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq20_1.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq20_1.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq20_1.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq20_1.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq20_1.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq20_1.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq20_1.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq20_1.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq20_1.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq20_1.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq20_1.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq20_1.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq20_1.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq20_1.0	59	64	+	nonrepeat	PGGB	1242	1242	1	
+seq20_1.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq20_1.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq20_1.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq20_1.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq20_1.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq20_1.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq20_1.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq20_1.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq20_1.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq20_1.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq20_1.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq20_1.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq20_1.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq20_1.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq20_1.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq21_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq21_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq21_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq21_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq21_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq21_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq21_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq21_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq21_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq21_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq21_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq21_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq21_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq21_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq21_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq21_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq21_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq21_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq21_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq21_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq21_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq21_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq21_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq21_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq21_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq21_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq21_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq21_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq21_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq21_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq21_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq21_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq21_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq21_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq21_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq21_1.0	36	RA_029_CAA_34	+	repeat	MOTIF	334	336	3	CAA
+seq21_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq21_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq21_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq21_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq21_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq21_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq21_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq21_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq21_1.0	45	PGGB_SPLIT_42_plus_361_450	+	boundary	PGGB_SPLIT	361	450	90	
+seq21_1.0	46	46	+	nonrepeat	PGGB	451	453	3	
+seq21_1.0	47	47	+	nonrepeat	PGGB	454	459	6	
+seq21_1.0	48	48	+	nonrepeat	PGGB	460	479	20	
+seq21_1.0	49	49	+	nonrepeat	PGGB	480	480	1	
+seq21_1.0	50	51	+	nonrepeat	PGGB	481	626	146	
+seq21_1.0	51	52	+	nonrepeat	PGGB	627	627	1	
+seq21_1.0	52	54	+	nonrepeat	PGGB	628	684	57	
+seq21_1.0	53	56	+	nonrepeat	PGGB	685	685	1	
+seq21_1.0	54	57	+	nonrepeat	PGGB	686	998	313	
+seq21_1.0	55	58	+	nonrepeat	PGGB	999	999	1	
+seq21_1.0	56	60	+	nonrepeat	PGGB	1000	1079	80	
+seq21_1.0	57	62	+	nonrepeat	PGGB	1080	1080	1	
+seq21_1.0	58	63	+	nonrepeat	PGGB	1081	1235	155	
+seq21_1.0	59	64	+	nonrepeat	PGGB	1236	1236	1	
+seq21_1.0	60	66	+	nonrepeat	PGGB	1237	1262	26	
+seq21_1.0	61	67	+	nonrepeat	PGGB	1263	1263	1	
+seq21_1.0	62	69	+	nonrepeat	PGGB	1264	1496	233	
+seq21_1.0	63	70	+	nonrepeat	PGGB	1497	1497	1	
+seq21_1.0	64	72	+	nonrepeat	PGGB	1498	1936	439	
+seq21_1.0	65	73	+	nonrepeat	PGGB	1937	1937	1	
+seq21_1.0	66	75	+	nonrepeat	PGGB	1938	2021	84	
+seq21_1.0	67	76	+	nonrepeat	PGGB	2022	2022	1	
+seq21_1.0	68	78	+	nonrepeat	PGGB	2023	2033	11	
+seq21_1.0	69	79	+	nonrepeat	PGGB	2034	2034	1	
+seq21_1.0	70	81	+	nonrepeat	PGGB	2035	2264	230	
+seq21_1.0	71	82	+	nonrepeat	PGGB	2265	2265	1	
+seq21_1.0	72	84	+	nonrepeat	PGGB	2266	2297	32	
+seq21_1.0	73	85	+	nonrepeat	PGGB	2298	2298	1	
+seq21_1.0	74	87	+	nonrepeat	PGGB	2299	2382	84	
+seq22_2.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq22_2.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq22_2.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq22_2.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq22_2.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq22_2.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq22_2.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq22_2.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq22_2.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq22_2.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq22_2.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq22_2.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq22_2.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq22_2.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq22_2.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq22_2.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq22_2.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq22_2.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq22_2.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq22_2.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq22_2.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq22_2.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq22_2.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq22_2.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq22_2.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq22_2.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq22_2.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq22_2.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq22_2.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq22_2.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq22_2.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq22_2.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq22_2.0	33	RA_027_CAA_31	+	repeat	MOTIF	325	327	3	CAA
+seq22_2.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq22_2.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq22_2.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq22_2.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq22_2.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq22_2.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq22_2.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq22_2.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq22_2.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq22_2.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq22_2.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq22_2.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq22_2.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq22_2.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq22_2.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq22_2.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq22_2.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq22_2.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq22_2.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq22_2.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq22_2.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq22_2.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq22_2.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq22_2.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq22_2.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq22_2.0	59	64	+	nonrepeat	PGGB	1242	1242	1	
+seq22_2.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq22_2.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq22_2.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq22_2.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq22_2.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq22_2.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq22_2.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq22_2.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq22_2.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq22_2.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq22_2.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq22_2.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq22_2.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq22_2.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq22_2.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq23_12.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq23_12.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq23_12.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq23_12.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq23_12.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq23_12.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq23_12.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq23_12.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq23_12.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq23_12.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq23_12.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq23_12.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq23_12.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq23_12.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq23_12.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq23_12.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq23_12.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq23_12.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq23_12.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq23_12.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq23_12.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq23_12.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq23_12.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq23_12.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq23_12.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq23_12.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq23_12.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq23_12.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq23_12.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq23_12.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq23_12.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq23_12.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq23_12.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq23_12.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq23_12.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq23_12.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq23_12.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq23_12.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq23_12.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq23_12.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq23_12.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq23_12.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq23_12.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq23_12.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq23_12.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq23_12.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq23_12.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq23_12.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq23_12.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq23_12.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq23_12.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq23_12.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq23_12.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq23_12.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq23_12.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq23_12.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq23_12.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq23_12.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq23_12.0	59	64	+	nonrepeat	PGGB	1242	1242	1	
+seq23_12.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq23_12.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq23_12.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq23_12.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq23_12.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq23_12.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq23_12.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq23_12.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq23_12.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq23_12.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq23_12.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq23_12.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq23_12.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq23_12.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq23_12.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq24_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq24_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq24_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq24_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq24_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq24_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq24_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq24_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq24_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq24_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq24_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq24_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq24_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq24_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq24_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq24_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq24_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq24_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq24_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq24_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq24_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq24_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq24_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq24_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq24_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq24_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq24_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq24_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq24_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq24_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq24_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq24_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq24_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq24_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq24_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq24_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq24_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq24_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq24_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq24_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq24_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq24_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq24_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq24_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq24_1.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq24_1.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq24_1.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq24_1.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq24_1.0	49	49	+	nonrepeat	PGGB	483	483	1	
+seq24_1.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq24_1.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq24_1.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq24_1.0	53	55	+	nonrepeat	PGGB	688	688	1	
+seq24_1.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq24_1.0	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq24_1.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq24_1.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq24_1.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq24_1.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq24_1.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq24_1.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq24_1.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq24_1.0	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq24_1.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq24_1.0	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq24_1.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq24_1.0	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq24_1.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq24_1.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq24_1.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq24_1.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq24_1.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq24_1.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq24_1.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq25_2.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq25_2.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq25_2.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq25_2.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq25_2.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq25_2.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq25_2.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq25_2.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq25_2.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq25_2.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq25_2.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq25_2.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq25_2.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq25_2.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq25_2.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq25_2.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq25_2.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq25_2.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq25_2.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq25_2.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq25_2.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq25_2.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq25_2.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq25_2.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq25_2.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq25_2.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq25_2.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq25_2.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq25_2.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq25_2.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq25_2.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq25_2.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq25_2.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq25_2.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq25_2.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq25_2.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq25_2.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq25_2.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq25_2.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq25_2.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq25_2.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq25_2.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq25_2.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq25_2.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq25_2.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq25_2.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq25_2.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq25_2.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq25_2.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq25_2.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq25_2.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq25_2.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq25_2.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq25_2.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq25_2.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq25_2.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq25_2.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq25_2.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq25_2.0	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq25_2.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq25_2.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq25_2.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq25_2.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq25_2.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq25_2.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq25_2.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq25_2.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq25_2.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq25_2.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq25_2.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq25_2.0	71	83	+	nonrepeat	PGGB	2271	2271	1	
+seq25_2.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq25_2.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq25_2.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq26_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq26_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq26_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq26_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq26_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq26_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq26_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq26_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq26_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq26_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq26_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq26_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq26_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq26_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq26_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq26_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq26_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq26_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq26_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq26_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq26_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq26_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq26_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq26_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq26_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq26_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq26_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq26_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq26_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq26_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq26_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq26_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq26_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq26_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq26_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq26_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq26_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq26_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq26_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq26_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq26_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq26_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq26_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq26_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq26_1.0	45	PGGB_SPLIT_42_plus_361_462	+	boundary	PGGB_SPLIT	361	462	102	
+seq26_1.0	46	46	+	nonrepeat	PGGB	463	465	3	
+seq26_1.0	47	47	+	nonrepeat	PGGB	466	471	6	
+seq26_1.0	48	48	+	nonrepeat	PGGB	472	491	20	
+seq26_1.0	49	49	+	nonrepeat	PGGB	492	492	1	
+seq26_1.0	50	51	+	nonrepeat	PGGB	493	638	146	
+seq26_1.0	51	52	+	nonrepeat	PGGB	639	639	1	
+seq26_1.0	52	54	+	nonrepeat	PGGB	640	696	57	
+seq26_1.0	53	56	+	nonrepeat	PGGB	697	697	1	
+seq26_1.0	54	57	+	nonrepeat	PGGB	698	1010	313	
+seq26_1.0	55	58	+	nonrepeat	PGGB	1011	1011	1	
+seq26_1.0	56	60	+	nonrepeat	PGGB	1012	1091	80	
+seq26_1.0	57	62	+	nonrepeat	PGGB	1092	1092	1	
+seq26_1.0	58	63	+	nonrepeat	PGGB	1093	1247	155	
+seq26_1.0	59	64	+	nonrepeat	PGGB	1248	1248	1	
+seq26_1.0	60	66	+	nonrepeat	PGGB	1249	1274	26	
+seq26_1.0	61	67	+	nonrepeat	PGGB	1275	1275	1	
+seq26_1.0	62	69	+	nonrepeat	PGGB	1276	1508	233	
+seq26_1.0	63	70	+	nonrepeat	PGGB	1509	1509	1	
+seq26_1.0	64	72	+	nonrepeat	PGGB	1510	1948	439	
+seq26_1.0	65	73	+	nonrepeat	PGGB	1949	1949	1	
+seq26_1.0	66	75	+	nonrepeat	PGGB	1950	2033	84	
+seq26_1.0	67	76	+	nonrepeat	PGGB	2034	2034	1	
+seq26_1.0	68	78	+	nonrepeat	PGGB	2035	2045	11	
+seq26_1.0	69	79	+	nonrepeat	PGGB	2046	2046	1	
+seq26_1.0	70	81	+	nonrepeat	PGGB	2047	2276	230	
+seq26_1.0	71	82	+	nonrepeat	PGGB	2277	2277	1	
+seq26_1.0	72	84	+	nonrepeat	PGGB	2278	2309	32	
+seq26_1.0	73	85	+	nonrepeat	PGGB	2310	2310	1	
+seq26_1.0	74	87	+	nonrepeat	PGGB	2311	2394	84	
+seq27_3.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq27_3.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq27_3.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq27_3.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq27_3.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq27_3.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq27_3.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq27_3.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq27_3.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq27_3.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq27_3.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq27_3.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq27_3.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq27_3.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq27_3.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq27_3.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq27_3.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq27_3.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq27_3.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq27_3.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq27_3.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq27_3.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq27_3.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq27_3.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq27_3.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq27_3.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq27_3.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq27_3.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq27_3.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq27_3.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq27_3.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq27_3.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq27_3.0	33	RA_027_CAA_31	+	repeat	MOTIF	325	327	3	CAA
+seq27_3.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq27_3.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq27_3.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq27_3.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq27_3.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq27_3.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq27_3.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq27_3.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq27_3.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq27_3.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq27_3.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq27_3.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq27_3.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq27_3.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq27_3.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq27_3.0	49	49	+	nonrepeat	PGGB	483	483	1	
+seq27_3.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq27_3.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq27_3.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq27_3.0	53	56	+	nonrepeat	PGGB	688	688	1	
+seq27_3.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq27_3.0	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq27_3.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq27_3.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq27_3.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq27_3.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq27_3.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq27_3.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq27_3.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq27_3.0	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq27_3.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq27_3.0	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq27_3.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq27_3.0	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq27_3.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq27_3.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq27_3.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq27_3.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq27_3.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq27_3.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq27_3.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq28_3.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq28_3.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq28_3.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq28_3.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq28_3.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq28_3.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq28_3.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq28_3.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq28_3.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq28_3.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq28_3.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq28_3.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq28_3.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq28_3.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq28_3.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq28_3.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq28_3.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq28_3.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq28_3.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq28_3.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq28_3.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq28_3.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq28_3.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq28_3.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq28_3.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq28_3.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq28_3.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq28_3.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq28_3.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq28_3.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq28_3.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq28_3.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq28_3.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq28_3.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq28_3.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq28_3.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq28_3.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq28_3.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq28_3.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq28_3.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq28_3.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq28_3.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq28_3.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq28_3.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq28_3.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq28_3.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq28_3.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq28_3.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq28_3.0	49	50	+	nonrepeat	PGGB	483	483	1	
+seq28_3.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq28_3.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq28_3.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq28_3.0	53	56	+	nonrepeat	PGGB	688	688	1	
+seq28_3.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq28_3.0	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq28_3.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq28_3.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq28_3.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq28_3.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq28_3.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq28_3.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq28_3.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq28_3.0	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq28_3.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq28_3.0	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq28_3.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq28_3.0	67	77	+	nonrepeat	PGGB	2025	2025	1	
+seq28_3.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq28_3.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq28_3.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq28_3.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq28_3.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq28_3.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq28_3.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq29_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq29_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq29_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq29_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq29_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq29_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq29_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq29_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq29_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq29_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq29_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq29_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq29_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq29_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq29_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq29_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq29_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq29_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq29_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq29_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq29_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq29_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq29_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq29_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq29_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq29_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq29_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq29_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq29_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq29_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq29_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq29_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq29_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq29_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq29_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq29_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq29_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq29_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq29_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq29_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq29_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq29_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq29_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq29_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq29_1.0	45	PGGB_SPLIT_42_plus_361_459	+	boundary	PGGB_SPLIT	361	459	99	
+seq29_1.0	46	46	+	nonrepeat	PGGB	460	462	3	
+seq29_1.0	47	47	+	nonrepeat	PGGB	463	468	6	
+seq29_1.0	48	48	+	nonrepeat	PGGB	469	488	20	
+seq29_1.0	49	49	+	nonrepeat	PGGB	489	489	1	
+seq29_1.0	50	51	+	nonrepeat	PGGB	490	635	146	
+seq29_1.0	51	53	+	nonrepeat	PGGB	636	636	1	
+seq29_1.0	52	54	+	nonrepeat	PGGB	637	693	57	
+seq29_1.0	53	56	+	nonrepeat	PGGB	694	694	1	
+seq29_1.0	54	57	+	nonrepeat	PGGB	695	1007	313	
+seq29_1.0	55	58	+	nonrepeat	PGGB	1008	1008	1	
+seq29_1.0	56	60	+	nonrepeat	PGGB	1009	1088	80	
+seq29_1.0	57	62	+	nonrepeat	PGGB	1089	1089	1	
+seq29_1.0	58	63	+	nonrepeat	PGGB	1090	1244	155	
+seq29_1.0	59	64	+	nonrepeat	PGGB	1245	1245	1	
+seq29_1.0	60	66	+	nonrepeat	PGGB	1246	1271	26	
+seq29_1.0	61	67	+	nonrepeat	PGGB	1272	1272	1	
+seq29_1.0	62	69	+	nonrepeat	PGGB	1273	1505	233	
+seq29_1.0	63	70	+	nonrepeat	PGGB	1506	1506	1	
+seq29_1.0	64	72	+	nonrepeat	PGGB	1507	1945	439	
+seq29_1.0	65	73	+	nonrepeat	PGGB	1946	1946	1	
+seq29_1.0	66	75	+	nonrepeat	PGGB	1947	2030	84	
+seq29_1.0	67	76	+	nonrepeat	PGGB	2031	2031	1	
+seq29_1.0	68	78	+	nonrepeat	PGGB	2032	2042	11	
+seq29_1.0	69	79	+	nonrepeat	PGGB	2043	2043	1	
+seq29_1.0	70	81	+	nonrepeat	PGGB	2044	2273	230	
+seq29_1.0	71	82	+	nonrepeat	PGGB	2274	2274	1	
+seq29_1.0	72	84	+	nonrepeat	PGGB	2275	2306	32	
+seq29_1.0	73	85	+	nonrepeat	PGGB	2307	2307	1	
+seq29_1.0	74	87	+	nonrepeat	PGGB	2308	2391	84	
+seq30_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq30_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq30_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq30_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq30_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq30_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq30_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq30_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq30_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq30_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq30_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq30_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq30_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq30_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq30_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq30_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq30_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq30_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq30_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq30_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq30_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq30_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq30_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq30_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq30_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq30_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq30_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq30_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq30_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq30_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq30_1.0	31	RA_025_CAG_28	+	repeat	MOTIF	319	321	3	CAG
+seq30_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq30_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq30_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq30_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq30_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq30_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq30_1.0	38	RA_034_CAG_39	+	repeat	MOTIF	340	342	3	CAG
+seq30_1.0	39	RA_035_CAG_40	+	repeat	MOTIF	343	345	3	CAG
+seq30_1.0	40	RA_036_CAA_41	+	repeat	MOTIF	346	348	3	CAA
+seq30_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq30_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq30_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq30_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq30_1.0	45	PGGB_SPLIT_42_plus_361_459	+	boundary	PGGB_SPLIT	361	459	99	
+seq30_1.0	46	47	+	nonrepeat	PGGB	460	465	6	
+seq30_1.0	47	48	+	nonrepeat	PGGB	466	485	20	
+seq30_1.0	48	49	+	nonrepeat	PGGB	486	486	1	
+seq30_1.0	49	51	+	nonrepeat	PGGB	487	632	146	
+seq30_1.0	50	52	+	nonrepeat	PGGB	633	633	1	
+seq30_1.0	51	54	+	nonrepeat	PGGB	634	690	57	
+seq30_1.0	52	56	+	nonrepeat	PGGB	691	691	1	
+seq30_1.0	53	57	+	nonrepeat	PGGB	692	1004	313	
+seq30_1.0	54	58	+	nonrepeat	PGGB	1005	1005	1	
+seq30_1.0	55	60	+	nonrepeat	PGGB	1006	1085	80	
+seq30_1.0	56	62	+	nonrepeat	PGGB	1086	1086	1	
+seq30_1.0	57	63	+	nonrepeat	PGGB	1087	1241	155	
+seq30_1.0	58	64	+	nonrepeat	PGGB	1242	1242	1	
+seq30_1.0	59	66	+	nonrepeat	PGGB	1243	1268	26	
+seq30_1.0	60	67	+	nonrepeat	PGGB	1269	1269	1	
+seq30_1.0	61	69	+	nonrepeat	PGGB	1270	1502	233	
+seq30_1.0	62	70	+	nonrepeat	PGGB	1503	1503	1	
+seq30_1.0	63	72	+	nonrepeat	PGGB	1504	1942	439	
+seq30_1.0	64	73	+	nonrepeat	PGGB	1943	1943	1	
+seq30_1.0	65	75	+	nonrepeat	PGGB	1944	2027	84	
+seq30_1.0	66	76	+	nonrepeat	PGGB	2028	2028	1	
+seq30_1.0	67	78	+	nonrepeat	PGGB	2029	2039	11	
+seq30_1.0	68	79	+	nonrepeat	PGGB	2040	2040	1	
+seq30_1.0	69	81	+	nonrepeat	PGGB	2041	2270	230	
+seq30_1.0	70	82	+	nonrepeat	PGGB	2271	2271	1	
+seq30_1.0	71	84	+	nonrepeat	PGGB	2272	2303	32	
+seq30_1.0	72	85	+	nonrepeat	PGGB	2304	2304	1	
+seq30_1.0	73	87	+	nonrepeat	PGGB	2305	2388	84	
+seq31_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq31_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq31_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq31_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq31_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq31_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq31_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq31_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq31_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq31_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq31_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq31_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq31_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq31_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq31_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq31_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq31_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq31_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq31_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq31_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq31_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq31_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq31_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq31_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq31_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq31_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq31_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq31_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq31_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq31_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq31_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq31_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq31_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq31_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq31_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq31_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq31_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq31_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq31_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq31_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq31_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq31_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq31_1.0	43	RA_039_CAA_46	+	repeat	MOTIF	355	357	3	CAA
+seq31_1.0	44	RA_040_CAA_48	+	repeat	MOTIF	358	360	3	CAA
+seq31_1.0	45	PGGB_SPLIT_42_plus_361_441	+	boundary	PGGB_SPLIT	361	441	81	
+seq31_1.0	46	46	+	nonrepeat	PGGB	442	444	3	
+seq31_1.0	47	47	+	nonrepeat	PGGB	445	450	6	
+seq31_1.0	48	48	+	nonrepeat	PGGB	451	470	20	
+seq31_1.0	49	49	+	nonrepeat	PGGB	471	471	1	
+seq31_1.0	50	51	+	nonrepeat	PGGB	472	617	146	
+seq31_1.0	51	52	+	nonrepeat	PGGB	618	618	1	
+seq31_1.0	52	54	+	nonrepeat	PGGB	619	675	57	
+seq31_1.0	53	56	+	nonrepeat	PGGB	676	676	1	
+seq31_1.0	54	57	+	nonrepeat	PGGB	677	989	313	
+seq31_1.0	55	58	+	nonrepeat	PGGB	990	990	1	
+seq31_1.0	56	60	+	nonrepeat	PGGB	991	1070	80	
+seq31_1.0	57	62	+	nonrepeat	PGGB	1071	1071	1	
+seq31_1.0	58	63	+	nonrepeat	PGGB	1072	1226	155	
+seq31_1.0	59	65	+	nonrepeat	PGGB	1227	1227	1	
+seq31_1.0	60	66	+	nonrepeat	PGGB	1228	1253	26	
+seq31_1.0	61	67	+	nonrepeat	PGGB	1254	1254	1	
+seq31_1.0	62	69	+	nonrepeat	PGGB	1255	1487	233	
+seq31_1.0	63	70	+	nonrepeat	PGGB	1488	1488	1	
+seq31_1.0	64	72	+	nonrepeat	PGGB	1489	1927	439	
+seq31_1.0	65	73	+	nonrepeat	PGGB	1928	1928	1	
+seq31_1.0	66	75	+	nonrepeat	PGGB	1929	2012	84	
+seq31_1.0	67	76	+	nonrepeat	PGGB	2013	2013	1	
+seq31_1.0	68	78	+	nonrepeat	PGGB	2014	2024	11	
+seq31_1.0	69	79	+	nonrepeat	PGGB	2025	2025	1	
+seq31_1.0	70	81	+	nonrepeat	PGGB	2026	2255	230	
+seq31_1.0	71	82	+	nonrepeat	PGGB	2256	2256	1	
+seq31_1.0	72	84	+	nonrepeat	PGGB	2257	2288	32	
+seq31_1.0	73	85	+	nonrepeat	PGGB	2289	2289	1	
+seq31_1.0	74	87	+	nonrepeat	PGGB	2290	2373	84	
+seq32_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq32_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq32_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq32_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq32_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq32_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq32_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq32_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq32_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq32_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq32_1.0	11	RA_006_GAG_8	+	repeat	MOTIF	259	261	3	GAG
+seq32_1.0	12	RA_007_GCG_9	+	repeat	MOTIF	262	264	3	GCG
+seq32_1.0	13	RA_008_GCG_10	+	repeat	MOTIF	265	267	3	GCG
+seq32_1.0	14	RA_009_GCG_11	+	repeat	MOTIF	268	270	3	GCG
+seq32_1.0	15	RA_012_GCG_14	+	repeat	MOTIF	271	273	3	GCG
+seq32_1.0	16	RA_013_GCG_15	+	repeat	MOTIF	274	276	3	GCG
+seq32_1.0	17	RA_014_GCC_16	+	repeat	MOTIF	277	279	3	GCC
+seq32_1.0	18	RA_015_GCC_17	+	repeat	MOTIF	280	282	3	GCC
+seq32_1.0	19	RA_016_GCC_18	+	repeat	MOTIF	283	285	3	GCC
+seq32_1.0	20	RA_017_GCC_19	+	repeat	MOTIF	286	288	3	GCC
+seq32_1.0	21	RA_018_GCC_20	+	repeat	MOTIF	289	291	3	GCC
+seq32_1.0	22	RA_019_GCG_21	+	repeat	MOTIF	292	294	3	GCG
+seq32_1.0	23	RA_020_CAA_22	+	repeat	MOTIF	295	297	3	CAA
+seq32_1.0	24	RA_021_CAG_23	+	repeat	MOTIF	298	300	3	CAG
+seq32_1.0	25	RA_022_CAA_24	+	repeat	MOTIF	301	303	3	CAA
+seq32_1.0	26	RA_023_CAG_25	+	repeat	MOTIF	304	306	3	CAG
+seq32_1.0	27	RA_024_CAA_26	+	repeat	MOTIF	307	309	3	CAA
+seq32_1.0	28	RA_025_CAG_28	+	repeat	MOTIF	310	312	3	CAG
+seq32_1.0	29	RA_026_CAG_29	+	repeat	MOTIF	313	315	3	CAG
+seq32_1.0	30	RA_027_CAG_30	+	repeat	MOTIF	316	318	3	CAG
+seq32_1.0	31	RA_028_CAG_32	+	repeat	MOTIF	319	321	3	CAG
+seq32_1.0	32	RA_029_CAG_33	+	repeat	MOTIF	322	324	3	CAG
+seq32_1.0	33	RA_030_CAG_35	+	repeat	MOTIF	325	327	3	CAG
+seq32_1.0	34	RA_031_CAG_36	+	repeat	MOTIF	328	330	3	CAG
+seq32_1.0	35	RA_032_CAA_37	+	repeat	MOTIF	331	333	3	CAA
+seq32_1.0	36	RA_033_CAG_38	+	repeat	MOTIF	334	336	3	CAG
+seq32_1.0	37	RA_034_CAG_39	+	repeat	MOTIF	337	339	3	CAG
+seq32_1.0	38	RA_035_CAG_40	+	repeat	MOTIF	340	342	3	CAG
+seq32_1.0	39	RA_036_CAG_42	+	repeat	MOTIF	343	345	3	CAG
+seq32_1.0	40	RA_037_CAG_43	+	repeat	MOTIF	346	348	3	CAG
+seq32_1.0	41	RA_038_CAG_44	+	repeat	MOTIF	349	351	3	CAG
+seq32_1.0	42	RA_039_CAG_45	+	repeat	MOTIF	352	354	3	CAG
+seq32_1.0	43	RA_040_CAG_47	+	repeat	MOTIF	355	357	3	CAG
+seq32_1.0	44	RA_041_CAA_50	+	repeat	MOTIF	358	360	3	CAA
+seq32_1.0	45	PGGB_SPLIT_42_plus_361_444	+	boundary	PGGB_SPLIT	361	444	84	
+seq32_1.0	46	46	+	nonrepeat	PGGB	445	447	3	
+seq32_1.0	47	47	+	nonrepeat	PGGB	448	453	6	
+seq32_1.0	48	48	+	nonrepeat	PGGB	454	473	20	
+seq32_1.0	49	49	+	nonrepeat	PGGB	474	474	1	
+seq32_1.0	50	51	+	nonrepeat	PGGB	475	620	146	
+seq32_1.0	51	52	+	nonrepeat	PGGB	621	621	1	
+seq32_1.0	52	54	+	nonrepeat	PGGB	622	678	57	
+seq32_1.0	53	56	+	nonrepeat	PGGB	679	679	1	
+seq32_1.0	54	57	+	nonrepeat	PGGB	680	992	313	
+seq32_1.0	55	58	+	nonrepeat	PGGB	993	993	1	
+seq32_1.0	56	60	+	nonrepeat	PGGB	994	1073	80	
+seq32_1.0	57	62	+	nonrepeat	PGGB	1074	1074	1	
+seq32_1.0	58	63	+	nonrepeat	PGGB	1075	1229	155	
+seq32_1.0	59	65	+	nonrepeat	PGGB	1230	1230	1	
+seq32_1.0	60	66	+	nonrepeat	PGGB	1231	1256	26	
+seq32_1.0	61	67	+	nonrepeat	PGGB	1257	1257	1	
+seq32_1.0	62	69	+	nonrepeat	PGGB	1258	1490	233	
+seq32_1.0	63	70	+	nonrepeat	PGGB	1491	1491	1	
+seq32_1.0	64	72	+	nonrepeat	PGGB	1492	1930	439	
+seq32_1.0	65	73	+	nonrepeat	PGGB	1931	1931	1	
+seq32_1.0	66	75	+	nonrepeat	PGGB	1932	2015	84	
+seq32_1.0	67	76	+	nonrepeat	PGGB	2016	2016	1	
+seq32_1.0	68	78	+	nonrepeat	PGGB	2017	2027	11	
+seq32_1.0	69	79	+	nonrepeat	PGGB	2028	2028	1	
+seq32_1.0	70	81	+	nonrepeat	PGGB	2029	2258	230	
+seq32_1.0	71	82	+	nonrepeat	PGGB	2259	2259	1	
+seq32_1.0	72	84	+	nonrepeat	PGGB	2260	2291	32	
+seq32_1.0	73	85	+	nonrepeat	PGGB	2292	2292	1	
+seq32_1.0	74	87	+	nonrepeat	PGGB	2293	2376	84	
+seq33_2.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq33_2.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq33_2.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq33_2.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq33_2.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq33_2.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq33_2.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq33_2.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq33_2.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq33_2.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq33_2.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq33_2.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq33_2.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq33_2.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq33_2.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq33_2.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq33_2.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq33_2.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq33_2.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq33_2.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq33_2.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq33_2.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq33_2.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq33_2.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq33_2.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq33_2.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq33_2.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq33_2.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq33_2.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq33_2.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq33_2.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq33_2.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq33_2.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq33_2.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq33_2.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq33_2.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq33_2.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq33_2.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq33_2.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq33_2.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq33_2.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq33_2.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq33_2.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq33_2.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq33_2.0	45	PGGB_SPLIT_42_plus_361_465	+	boundary	PGGB_SPLIT	361	465	105	
+seq33_2.0	46	46	+	nonrepeat	PGGB	466	468	3	
+seq33_2.0	47	47	+	nonrepeat	PGGB	469	474	6	
+seq33_2.0	48	48	+	nonrepeat	PGGB	475	494	20	
+seq33_2.0	49	49	+	nonrepeat	PGGB	495	495	1	
+seq33_2.0	50	51	+	nonrepeat	PGGB	496	641	146	
+seq33_2.0	51	52	+	nonrepeat	PGGB	642	642	1	
+seq33_2.0	52	54	+	nonrepeat	PGGB	643	699	57	
+seq33_2.0	53	56	+	nonrepeat	PGGB	700	700	1	
+seq33_2.0	54	57	+	nonrepeat	PGGB	701	1013	313	
+seq33_2.0	55	58	+	nonrepeat	PGGB	1014	1014	1	
+seq33_2.0	56	60	+	nonrepeat	PGGB	1015	1094	80	
+seq33_2.0	57	62	+	nonrepeat	PGGB	1095	1095	1	
+seq33_2.0	58	63	+	nonrepeat	PGGB	1096	1250	155	
+seq33_2.0	59	65	+	nonrepeat	PGGB	1251	1251	1	
+seq33_2.0	60	66	+	nonrepeat	PGGB	1252	1277	26	
+seq33_2.0	61	67	+	nonrepeat	PGGB	1278	1278	1	
+seq33_2.0	62	69	+	nonrepeat	PGGB	1279	1511	233	
+seq33_2.0	63	70	+	nonrepeat	PGGB	1512	1512	1	
+seq33_2.0	64	72	+	nonrepeat	PGGB	1513	1951	439	
+seq33_2.0	65	73	+	nonrepeat	PGGB	1952	1952	1	
+seq33_2.0	66	75	+	nonrepeat	PGGB	1953	2036	84	
+seq33_2.0	67	76	+	nonrepeat	PGGB	2037	2037	1	
+seq33_2.0	68	78	+	nonrepeat	PGGB	2038	2048	11	
+seq33_2.0	69	79	+	nonrepeat	PGGB	2049	2049	1	
+seq33_2.0	70	81	+	nonrepeat	PGGB	2050	2279	230	
+seq33_2.0	71	82	+	nonrepeat	PGGB	2280	2280	1	
+seq33_2.0	72	84	+	nonrepeat	PGGB	2281	2312	32	
+seq33_2.0	73	85	+	nonrepeat	PGGB	2313	2313	1	
+seq33_2.0	74	87	+	nonrepeat	PGGB	2314	2397	84	
+seq34_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq34_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq34_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq34_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq34_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq34_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq34_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq34_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq34_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq34_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq34_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq34_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq34_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq34_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq34_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq34_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq34_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq34_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq34_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq34_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq34_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq34_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq34_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq34_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq34_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq34_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq34_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq34_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq34_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq34_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq34_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq34_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq34_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq34_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq34_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq34_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq34_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq34_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq34_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq34_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq34_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq34_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq34_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq34_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq34_1.0	45	PGGB_SPLIT_42_plus_361_459	+	boundary	PGGB_SPLIT	361	459	99	
+seq34_1.0	46	44	+	nonrepeat	PGGB	460	462	3	
+seq34_1.0	47	46	+	nonrepeat	PGGB	463	465	3	
+seq34_1.0	48	47	+	nonrepeat	PGGB	466	471	6	
+seq34_1.0	49	48	+	nonrepeat	PGGB	472	491	20	
+seq34_1.0	50	49	+	nonrepeat	PGGB	492	492	1	
+seq34_1.0	51	51	+	nonrepeat	PGGB	493	638	146	
+seq34_1.0	52	52	+	nonrepeat	PGGB	639	639	1	
+seq34_1.0	53	54	+	nonrepeat	PGGB	640	696	57	
+seq34_1.0	54	56	+	nonrepeat	PGGB	697	697	1	
+seq34_1.0	55	57	+	nonrepeat	PGGB	698	1010	313	
+seq34_1.0	56	58	+	nonrepeat	PGGB	1011	1011	1	
+seq34_1.0	57	60	+	nonrepeat	PGGB	1012	1091	80	
+seq34_1.0	58	62	+	nonrepeat	PGGB	1092	1092	1	
+seq34_1.0	59	63	+	nonrepeat	PGGB	1093	1247	155	
+seq34_1.0	60	64	+	nonrepeat	PGGB	1248	1248	1	
+seq34_1.0	61	66	+	nonrepeat	PGGB	1249	1274	26	
+seq34_1.0	62	67	+	nonrepeat	PGGB	1275	1275	1	
+seq34_1.0	63	69	+	nonrepeat	PGGB	1276	1508	233	
+seq34_1.0	64	70	+	nonrepeat	PGGB	1509	1509	1	
+seq34_1.0	65	72	+	nonrepeat	PGGB	1510	1948	439	
+seq34_1.0	66	73	+	nonrepeat	PGGB	1949	1949	1	
+seq34_1.0	67	75	+	nonrepeat	PGGB	1950	2033	84	
+seq34_1.0	68	76	+	nonrepeat	PGGB	2034	2034	1	
+seq34_1.0	69	78	+	nonrepeat	PGGB	2035	2045	11	
+seq34_1.0	70	79	+	nonrepeat	PGGB	2046	2046	1	
+seq34_1.0	71	81	+	nonrepeat	PGGB	2047	2276	230	
+seq34_1.0	72	82	+	nonrepeat	PGGB	2277	2277	1	
+seq34_1.0	73	84	+	nonrepeat	PGGB	2278	2309	32	
+seq34_1.0	74	85	+	nonrepeat	PGGB	2310	2310	1	
+seq34_1.0	75	87	+	nonrepeat	PGGB	2311	2394	84	
+seq35_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq35_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq35_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq35_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq35_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq35_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq35_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq35_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq35_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq35_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq35_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq35_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq35_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq35_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq35_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq35_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq35_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq35_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq35_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq35_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq35_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq35_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq35_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq35_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq35_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq35_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq35_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq35_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq35_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq35_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq35_1.0	31	RA_025_CAG_28	+	repeat	MOTIF	319	321	3	CAG
+seq35_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq35_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq35_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq35_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq35_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq35_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq35_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq35_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq35_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq35_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq35_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq35_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq35_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq35_1.0	45	PGGB_SPLIT_42_plus_361_459	+	boundary	PGGB_SPLIT	361	459	99	
+seq35_1.0	46	46	+	nonrepeat	PGGB	460	462	3	
+seq35_1.0	47	47	+	nonrepeat	PGGB	463	468	6	
+seq35_1.0	48	48	+	nonrepeat	PGGB	469	488	20	
+seq35_1.0	49	49	+	nonrepeat	PGGB	489	489	1	
+seq35_1.0	50	51	+	nonrepeat	PGGB	490	635	146	
+seq35_1.0	51	53	+	nonrepeat	PGGB	636	636	1	
+seq35_1.0	52	54	+	nonrepeat	PGGB	637	693	57	
+seq35_1.0	53	56	+	nonrepeat	PGGB	694	694	1	
+seq35_1.0	54	57	+	nonrepeat	PGGB	695	1007	313	
+seq35_1.0	55	58	+	nonrepeat	PGGB	1008	1008	1	
+seq35_1.0	56	60	+	nonrepeat	PGGB	1009	1088	80	
+seq35_1.0	57	62	+	nonrepeat	PGGB	1089	1089	1	
+seq35_1.0	58	63	+	nonrepeat	PGGB	1090	1244	155	
+seq35_1.0	59	64	+	nonrepeat	PGGB	1245	1245	1	
+seq35_1.0	60	66	+	nonrepeat	PGGB	1246	1271	26	
+seq35_1.0	61	67	+	nonrepeat	PGGB	1272	1272	1	
+seq35_1.0	62	69	+	nonrepeat	PGGB	1273	1505	233	
+seq35_1.0	63	70	+	nonrepeat	PGGB	1506	1506	1	
+seq35_1.0	64	72	+	nonrepeat	PGGB	1507	1945	439	
+seq35_1.0	65	73	+	nonrepeat	PGGB	1946	1946	1	
+seq35_1.0	66	75	+	nonrepeat	PGGB	1947	2030	84	
+seq35_1.0	67	76	+	nonrepeat	PGGB	2031	2031	1	
+seq35_1.0	68	78	+	nonrepeat	PGGB	2032	2042	11	
+seq35_1.0	69	79	+	nonrepeat	PGGB	2043	2043	1	
+seq35_1.0	70	81	+	nonrepeat	PGGB	2044	2273	230	
+seq35_1.0	71	82	+	nonrepeat	PGGB	2274	2274	1	
+seq35_1.0	72	84	+	nonrepeat	PGGB	2275	2306	32	
+seq35_1.0	73	85	+	nonrepeat	PGGB	2307	2307	1	
+seq35_1.0	74	87	+	nonrepeat	PGGB	2308	2391	84	
+seq36_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq36_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq36_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq36_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq36_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq36_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq36_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq36_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq36_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq36_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq36_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq36_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq36_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq36_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq36_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq36_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq36_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq36_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq36_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq36_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq36_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq36_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq36_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq36_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq36_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq36_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq36_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq36_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq36_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq36_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq36_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq36_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq36_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq36_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq36_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq36_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq36_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq36_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq36_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq36_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq36_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq36_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq36_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq36_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq36_1.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq36_1.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq36_1.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq36_1.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq36_1.0	49	49	+	nonrepeat	PGGB	483	483	1	
+seq36_1.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq36_1.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq36_1.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq36_1.0	53	56	+	nonrepeat	PGGB	688	688	1	
+seq36_1.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq36_1.0	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq36_1.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq36_1.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq36_1.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq36_1.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq36_1.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq36_1.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq36_1.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq36_1.0	63	71	+	nonrepeat	PGGB	1500	1500	1	
+seq36_1.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq36_1.0	65	74	+	nonrepeat	PGGB	1940	1940	1	
+seq36_1.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq36_1.0	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq36_1.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq36_1.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq36_1.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq36_1.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq36_1.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq36_1.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq36_1.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq37_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq37_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq37_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq37_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq37_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq37_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq37_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq37_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq37_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq37_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq37_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq37_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq37_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq37_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq37_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq37_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq37_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq37_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq37_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq37_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq37_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq37_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq37_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq37_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq37_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq37_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq37_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq37_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq37_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq37_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq37_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq37_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq37_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq37_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq37_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq37_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq37_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq37_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq37_1.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq37_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq37_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq37_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq37_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq37_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq37_1.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq37_1.0	46	44	+	nonrepeat	PGGB	457	459	3	
+seq37_1.0	47	46	+	nonrepeat	PGGB	460	462	3	
+seq37_1.0	48	47	+	nonrepeat	PGGB	463	468	6	
+seq37_1.0	49	48	+	nonrepeat	PGGB	469	488	20	
+seq37_1.0	50	49	+	nonrepeat	PGGB	489	489	1	
+seq37_1.0	51	51	+	nonrepeat	PGGB	490	635	146	
+seq37_1.0	52	52	+	nonrepeat	PGGB	636	636	1	
+seq37_1.0	53	54	+	nonrepeat	PGGB	637	693	57	
+seq37_1.0	54	56	+	nonrepeat	PGGB	694	694	1	
+seq37_1.0	55	57	+	nonrepeat	PGGB	695	1007	313	
+seq37_1.0	56	58	+	nonrepeat	PGGB	1008	1008	1	
+seq37_1.0	57	60	+	nonrepeat	PGGB	1009	1088	80	
+seq37_1.0	58	62	+	nonrepeat	PGGB	1089	1089	1	
+seq37_1.0	59	63	+	nonrepeat	PGGB	1090	1244	155	
+seq37_1.0	60	65	+	nonrepeat	PGGB	1245	1245	1	
+seq37_1.0	61	66	+	nonrepeat	PGGB	1246	1271	26	
+seq37_1.0	62	67	+	nonrepeat	PGGB	1272	1272	1	
+seq37_1.0	63	69	+	nonrepeat	PGGB	1273	1505	233	
+seq37_1.0	64	70	+	nonrepeat	PGGB	1506	1506	1	
+seq37_1.0	65	72	+	nonrepeat	PGGB	1507	1945	439	
+seq37_1.0	66	73	+	nonrepeat	PGGB	1946	1946	1	
+seq37_1.0	67	75	+	nonrepeat	PGGB	1947	2030	84	
+seq37_1.0	68	76	+	nonrepeat	PGGB	2031	2031	1	
+seq37_1.0	69	78	+	nonrepeat	PGGB	2032	2042	11	
+seq37_1.0	70	79	+	nonrepeat	PGGB	2043	2043	1	
+seq37_1.0	71	81	+	nonrepeat	PGGB	2044	2273	230	
+seq37_1.0	72	82	+	nonrepeat	PGGB	2274	2274	1	
+seq37_1.0	73	84	+	nonrepeat	PGGB	2275	2306	32	
+seq37_1.0	74	85	+	nonrepeat	PGGB	2307	2307	1	
+seq37_1.0	75	87	+	nonrepeat	PGGB	2308	2391	84	
+seq38_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq38_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq38_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq38_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq38_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq38_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq38_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq38_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq38_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq38_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq38_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq38_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq38_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq38_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq38_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq38_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq38_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq38_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq38_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq38_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq38_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq38_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq38_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq38_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq38_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq38_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq38_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq38_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq38_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq38_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq38_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq38_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq38_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq38_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq38_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq38_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq38_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq38_1.0	38	RA_033_CAG_38	+	repeat	MOTIF	340	342	3	CAG
+seq38_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq38_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq38_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq38_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq38_1.0	43	RA_039_CAA_46	+	repeat	MOTIF	355	357	3	CAA
+seq38_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq38_1.0	45	42	+	nonrepeat	PGGB	361	468	108	
+seq38_1.0	46	46	+	nonrepeat	PGGB	469	471	3	
+seq38_1.0	47	47	+	nonrepeat	PGGB	472	477	6	
+seq38_1.0	48	48	+	nonrepeat	PGGB	478	497	20	
+seq38_1.0	49	49	+	nonrepeat	PGGB	498	498	1	
+seq38_1.0	50	51	+	nonrepeat	PGGB	499	644	146	
+seq38_1.0	51	52	+	nonrepeat	PGGB	645	645	1	
+seq38_1.0	52	54	+	nonrepeat	PGGB	646	702	57	
+seq38_1.0	53	56	+	nonrepeat	PGGB	703	703	1	
+seq38_1.0	54	57	+	nonrepeat	PGGB	704	1016	313	
+seq38_1.0	55	58	+	nonrepeat	PGGB	1017	1017	1	
+seq38_1.0	56	60	+	nonrepeat	PGGB	1018	1097	80	
+seq38_1.0	57	62	+	nonrepeat	PGGB	1098	1098	1	
+seq38_1.0	58	63	+	nonrepeat	PGGB	1099	1253	155	
+seq38_1.0	59	65	+	nonrepeat	PGGB	1254	1254	1	
+seq38_1.0	60	66	+	nonrepeat	PGGB	1255	1280	26	
+seq38_1.0	61	67	+	nonrepeat	PGGB	1281	1281	1	
+seq38_1.0	62	69	+	nonrepeat	PGGB	1282	1514	233	
+seq38_1.0	63	70	+	nonrepeat	PGGB	1515	1515	1	
+seq38_1.0	64	72	+	nonrepeat	PGGB	1516	1954	439	
+seq38_1.0	65	73	+	nonrepeat	PGGB	1955	1955	1	
+seq38_1.0	66	75	+	nonrepeat	PGGB	1956	2039	84	
+seq38_1.0	67	76	+	nonrepeat	PGGB	2040	2040	1	
+seq38_1.0	68	78	+	nonrepeat	PGGB	2041	2051	11	
+seq38_1.0	69	79	+	nonrepeat	PGGB	2052	2052	1	
+seq38_1.0	70	81	+	nonrepeat	PGGB	2053	2282	230	
+seq38_1.0	71	82	+	nonrepeat	PGGB	2283	2283	1	
+seq38_1.0	72	84	+	nonrepeat	PGGB	2284	2315	32	
+seq38_1.0	73	85	+	nonrepeat	PGGB	2316	2316	1	
+seq38_1.0	74	87	+	nonrepeat	PGGB	2317	2400	84	
+seq39_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq39_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq39_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq39_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq39_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq39_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq39_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq39_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq39_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq39_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq39_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq39_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq39_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq39_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq39_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq39_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq39_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq39_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq39_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq39_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq39_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq39_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq39_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq39_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq39_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq39_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq39_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq39_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq39_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq39_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq39_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq39_1.0	32	RA_028_CAG_32	+	repeat	MOTIF	322	324	3	CAG
+seq39_1.0	33	RA_029_CAG_33	+	repeat	MOTIF	325	327	3	CAG
+seq39_1.0	34	RA_030_CAG_35	+	repeat	MOTIF	328	330	3	CAG
+seq39_1.0	35	RA_031_CAG_36	+	repeat	MOTIF	331	333	3	CAG
+seq39_1.0	36	RA_032_CAA_37	+	repeat	MOTIF	334	336	3	CAA
+seq39_1.0	37	RA_033_CAG_38	+	repeat	MOTIF	337	339	3	CAG
+seq39_1.0	38	RA_034_CAG_39	+	repeat	MOTIF	340	342	3	CAG
+seq39_1.0	39	RA_035_CAG_40	+	repeat	MOTIF	343	345	3	CAG
+seq39_1.0	40	RA_037_CAG_43	+	repeat	MOTIF	346	348	3	CAG
+seq39_1.0	41	RA_038_CAG_44	+	repeat	MOTIF	349	351	3	CAG
+seq39_1.0	42	RA_039_CAG_45	+	repeat	MOTIF	352	354	3	CAG
+seq39_1.0	43	RA_040_CAG_47	+	repeat	MOTIF	355	357	3	CAG
+seq39_1.0	44	RA_041_CAG_49	+	repeat	MOTIF	358	360	3	CAG
+seq39_1.0	45	PGGB_SPLIT_42_plus_361_447	+	boundary	PGGB_SPLIT	361	447	87	
+seq39_1.0	46	46	+	nonrepeat	PGGB	448	450	3	
+seq39_1.0	47	47	+	nonrepeat	PGGB	451	456	6	
+seq39_1.0	48	48	+	nonrepeat	PGGB	457	476	20	
+seq39_1.0	49	49	+	nonrepeat	PGGB	477	477	1	
+seq39_1.0	50	51	+	nonrepeat	PGGB	478	623	146	
+seq39_1.0	51	52	+	nonrepeat	PGGB	624	624	1	
+seq39_1.0	52	54	+	nonrepeat	PGGB	625	681	57	
+seq39_1.0	53	56	+	nonrepeat	PGGB	682	682	1	
+seq39_1.0	54	57	+	nonrepeat	PGGB	683	995	313	
+seq39_1.0	55	58	+	nonrepeat	PGGB	996	996	1	
+seq39_1.0	56	60	+	nonrepeat	PGGB	997	1076	80	
+seq39_1.0	57	61	+	nonrepeat	PGGB	1077	1077	1	
+seq39_1.0	58	63	+	nonrepeat	PGGB	1078	1232	155	
+seq39_1.0	59	64	+	nonrepeat	PGGB	1233	1233	1	
+seq39_1.0	60	66	+	nonrepeat	PGGB	1234	1259	26	
+seq39_1.0	61	67	+	nonrepeat	PGGB	1260	1260	1	
+seq39_1.0	62	69	+	nonrepeat	PGGB	1261	1493	233	
+seq39_1.0	63	70	+	nonrepeat	PGGB	1494	1494	1	
+seq39_1.0	64	72	+	nonrepeat	PGGB	1495	1933	439	
+seq39_1.0	65	73	+	nonrepeat	PGGB	1934	1934	1	
+seq39_1.0	66	75	+	nonrepeat	PGGB	1935	2018	84	
+seq39_1.0	67	76	+	nonrepeat	PGGB	2019	2019	1	
+seq39_1.0	68	78	+	nonrepeat	PGGB	2020	2030	11	
+seq39_1.0	69	79	+	nonrepeat	PGGB	2031	2031	1	
+seq39_1.0	70	81	+	nonrepeat	PGGB	2032	2261	230	
+seq39_1.0	71	82	+	nonrepeat	PGGB	2262	2262	1	
+seq39_1.0	72	84	+	nonrepeat	PGGB	2263	2294	32	
+seq39_1.0	73	85	+	nonrepeat	PGGB	2295	2295	1	
+seq39_1.0	74	87	+	nonrepeat	PGGB	2296	2379	84	
+seq40_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq40_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq40_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq40_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq40_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq40_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq40_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq40_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq40_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq40_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq40_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq40_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq40_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq40_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq40_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq40_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq40_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq40_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq40_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq40_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq40_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq40_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq40_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq40_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq40_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq40_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq40_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq40_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq40_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq40_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq40_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq40_1.0	32	RA_027_CAG_30	+	repeat	MOTIF	322	324	3	CAG
+seq40_1.0	33	RA_028_CAG_32	+	repeat	MOTIF	325	327	3	CAG
+seq40_1.0	34	RA_029_CAG_33	+	repeat	MOTIF	328	330	3	CAG
+seq40_1.0	35	RA_030_CAG_35	+	repeat	MOTIF	331	333	3	CAG
+seq40_1.0	36	RA_031_CAG_36	+	repeat	MOTIF	334	336	3	CAG
+seq40_1.0	37	RA_033_CAG_38	+	repeat	MOTIF	337	339	3	CAG
+seq40_1.0	38	RA_034_CAG_39	+	repeat	MOTIF	340	342	3	CAG
+seq40_1.0	39	RA_035_CAG_40	+	repeat	MOTIF	343	345	3	CAG
+seq40_1.0	40	RA_036_CAA_41	+	repeat	MOTIF	346	348	3	CAA
+seq40_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq40_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq40_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq40_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq40_1.0	45	PGGB_SPLIT_42_plus_361_459	+	boundary	PGGB_SPLIT	361	459	99	
+seq40_1.0	46	46	+	nonrepeat	PGGB	460	462	3	
+seq40_1.0	47	47	+	nonrepeat	PGGB	463	468	6	
+seq40_1.0	48	48	+	nonrepeat	PGGB	469	488	20	
+seq40_1.0	49	49	+	nonrepeat	PGGB	489	489	1	
+seq40_1.0	50	51	+	nonrepeat	PGGB	490	635	146	
+seq40_1.0	51	52	+	nonrepeat	PGGB	636	636	1	
+seq40_1.0	52	54	+	nonrepeat	PGGB	637	693	57	
+seq40_1.0	53	56	+	nonrepeat	PGGB	694	694	1	
+seq40_1.0	54	57	+	nonrepeat	PGGB	695	1007	313	
+seq40_1.0	55	58	+	nonrepeat	PGGB	1008	1008	1	
+seq40_1.0	56	60	+	nonrepeat	PGGB	1009	1088	80	
+seq40_1.0	57	62	+	nonrepeat	PGGB	1089	1089	1	
+seq40_1.0	58	63	+	nonrepeat	PGGB	1090	1244	155	
+seq40_1.0	59	64	+	nonrepeat	PGGB	1245	1245	1	
+seq40_1.0	60	66	+	nonrepeat	PGGB	1246	1271	26	
+seq40_1.0	61	67	+	nonrepeat	PGGB	1272	1272	1	
+seq40_1.0	62	69	+	nonrepeat	PGGB	1273	1505	233	
+seq40_1.0	63	70	+	nonrepeat	PGGB	1506	1506	1	
+seq40_1.0	64	72	+	nonrepeat	PGGB	1507	1945	439	
+seq40_1.0	65	73	+	nonrepeat	PGGB	1946	1946	1	
+seq40_1.0	66	75	+	nonrepeat	PGGB	1947	2030	84	
+seq40_1.0	67	76	+	nonrepeat	PGGB	2031	2031	1	
+seq40_1.0	68	78	+	nonrepeat	PGGB	2032	2042	11	
+seq40_1.0	69	79	+	nonrepeat	PGGB	2043	2043	1	
+seq40_1.0	70	81	+	nonrepeat	PGGB	2044	2273	230	
+seq40_1.0	71	82	+	nonrepeat	PGGB	2274	2274	1	
+seq40_1.0	72	84	+	nonrepeat	PGGB	2275	2306	32	
+seq40_1.0	73	85	+	nonrepeat	PGGB	2307	2307	1	
+seq40_1.0	74	87	+	nonrepeat	PGGB	2308	2391	84	
+seq41_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq41_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq41_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq41_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq41_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq41_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq41_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq41_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq41_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq41_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq41_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq41_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq41_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq41_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq41_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq41_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq41_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq41_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq41_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq41_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq41_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq41_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq41_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq41_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq41_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq41_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq41_1.0	27	RA_022_CAA_24	+	repeat	MOTIF	307	309	3	CAA
+seq41_1.0	28	RA_023_CAG_25	+	repeat	MOTIF	310	312	3	CAG
+seq41_1.0	29	RA_024_CAA_26	+	repeat	MOTIF	313	315	3	CAA
+seq41_1.0	30	RA_025_CAG_28	+	repeat	MOTIF	316	318	3	CAG
+seq41_1.0	31	RA_026_CAG_29	+	repeat	MOTIF	319	321	3	CAG
+seq41_1.0	32	RA_027_CAG_30	+	repeat	MOTIF	322	324	3	CAG
+seq41_1.0	33	RA_028_CAG_32	+	repeat	MOTIF	325	327	3	CAG
+seq41_1.0	34	RA_029_CAG_33	+	repeat	MOTIF	328	330	3	CAG
+seq41_1.0	35	RA_030_CAG_35	+	repeat	MOTIF	331	333	3	CAG
+seq41_1.0	36	RA_031_CAG_36	+	repeat	MOTIF	334	336	3	CAG
+seq41_1.0	37	RA_032_CAA_37	+	repeat	MOTIF	337	339	3	CAA
+seq41_1.0	38	RA_033_CAG_38	+	repeat	MOTIF	340	342	3	CAG
+seq41_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq41_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq41_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq41_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq41_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq41_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq41_1.0	45	PGGB_SPLIT_42_plus_361_450	+	boundary	PGGB_SPLIT	361	450	90	
+seq41_1.0	46	46	+	nonrepeat	PGGB	451	453	3	
+seq41_1.0	47	47	+	nonrepeat	PGGB	454	459	6	
+seq41_1.0	48	48	+	nonrepeat	PGGB	460	479	20	
+seq41_1.0	49	49	+	nonrepeat	PGGB	480	480	1	
+seq41_1.0	50	51	+	nonrepeat	PGGB	481	626	146	
+seq41_1.0	51	52	+	nonrepeat	PGGB	627	627	1	
+seq41_1.0	52	54	+	nonrepeat	PGGB	628	684	57	
+seq41_1.0	53	56	+	nonrepeat	PGGB	685	685	1	
+seq41_1.0	54	57	+	nonrepeat	PGGB	686	998	313	
+seq41_1.0	55	58	+	nonrepeat	PGGB	999	999	1	
+seq41_1.0	56	60	+	nonrepeat	PGGB	1000	1079	80	
+seq41_1.0	57	62	+	nonrepeat	PGGB	1080	1080	1	
+seq41_1.0	58	63	+	nonrepeat	PGGB	1081	1235	155	
+seq41_1.0	59	65	+	nonrepeat	PGGB	1236	1236	1	
+seq41_1.0	60	66	+	nonrepeat	PGGB	1237	1262	26	
+seq41_1.0	61	67	+	nonrepeat	PGGB	1263	1263	1	
+seq41_1.0	62	69	+	nonrepeat	PGGB	1264	1496	233	
+seq41_1.0	63	70	+	nonrepeat	PGGB	1497	1497	1	
+seq41_1.0	64	72	+	nonrepeat	PGGB	1498	1936	439	
+seq41_1.0	65	73	+	nonrepeat	PGGB	1937	1937	1	
+seq41_1.0	66	75	+	nonrepeat	PGGB	1938	2021	84	
+seq41_1.0	67	76	+	nonrepeat	PGGB	2022	2022	1	
+seq41_1.0	68	78	+	nonrepeat	PGGB	2023	2033	11	
+seq41_1.0	69	79	+	nonrepeat	PGGB	2034	2034	1	
+seq41_1.0	70	81	+	nonrepeat	PGGB	2035	2264	230	
+seq41_1.0	71	82	+	nonrepeat	PGGB	2265	2265	1	
+seq41_1.0	72	84	+	nonrepeat	PGGB	2266	2297	32	
+seq41_1.0	73	85	+	nonrepeat	PGGB	2298	2298	1	
+seq41_1.0	74	87	+	nonrepeat	PGGB	2299	2382	84	
+seq42_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq42_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq42_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq42_1.0	4	6	+	nonrepeat	PGGB	226	226	1	
+seq42_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq42_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq42_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq42_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq42_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq42_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq42_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq42_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq42_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq42_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq42_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq42_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq42_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq42_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq42_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq42_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq42_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq42_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq42_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq42_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq42_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq42_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq42_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq42_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq42_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq42_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq42_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq42_1.0	32	RA_026_CAG_29	+	repeat	MOTIF	322	324	3	CAG
+seq42_1.0	33	RA_027_CAG_30	+	repeat	MOTIF	325	327	3	CAG
+seq42_1.0	34	RA_028_CAG_32	+	repeat	MOTIF	328	330	3	CAG
+seq42_1.0	35	RA_029_CAG_33	+	repeat	MOTIF	331	333	3	CAG
+seq42_1.0	36	RA_030_CAG_35	+	repeat	MOTIF	334	336	3	CAG
+seq42_1.0	37	RA_031_CAG_36	+	repeat	MOTIF	337	339	3	CAG
+seq42_1.0	38	RA_032_CAA_37	+	repeat	MOTIF	340	342	3	CAA
+seq42_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq42_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq42_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq42_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq42_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq42_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq42_1.0	45	PGGB_SPLIT_42_plus_361_453	+	boundary	PGGB_SPLIT	361	453	93	
+seq42_1.0	46	46	+	nonrepeat	PGGB	454	456	3	
+seq42_1.0	47	47	+	nonrepeat	PGGB	457	462	6	
+seq42_1.0	48	48	+	nonrepeat	PGGB	463	482	20	
+seq42_1.0	49	49	+	nonrepeat	PGGB	483	483	1	
+seq42_1.0	50	51	+	nonrepeat	PGGB	484	629	146	
+seq42_1.0	51	52	+	nonrepeat	PGGB	630	630	1	
+seq42_1.0	52	54	+	nonrepeat	PGGB	631	687	57	
+seq42_1.0	53	56	+	nonrepeat	PGGB	688	688	1	
+seq42_1.0	54	57	+	nonrepeat	PGGB	689	1001	313	
+seq42_1.0	55	58	+	nonrepeat	PGGB	1002	1002	1	
+seq42_1.0	56	60	+	nonrepeat	PGGB	1003	1082	80	
+seq42_1.0	57	62	+	nonrepeat	PGGB	1083	1083	1	
+seq42_1.0	58	63	+	nonrepeat	PGGB	1084	1238	155	
+seq42_1.0	59	64	+	nonrepeat	PGGB	1239	1239	1	
+seq42_1.0	60	66	+	nonrepeat	PGGB	1240	1265	26	
+seq42_1.0	61	67	+	nonrepeat	PGGB	1266	1266	1	
+seq42_1.0	62	69	+	nonrepeat	PGGB	1267	1499	233	
+seq42_1.0	63	70	+	nonrepeat	PGGB	1500	1500	1	
+seq42_1.0	64	72	+	nonrepeat	PGGB	1501	1939	439	
+seq42_1.0	65	73	+	nonrepeat	PGGB	1940	1940	1	
+seq42_1.0	66	75	+	nonrepeat	PGGB	1941	2024	84	
+seq42_1.0	67	76	+	nonrepeat	PGGB	2025	2025	1	
+seq42_1.0	68	78	+	nonrepeat	PGGB	2026	2036	11	
+seq42_1.0	69	79	+	nonrepeat	PGGB	2037	2037	1	
+seq42_1.0	70	81	+	nonrepeat	PGGB	2038	2267	230	
+seq42_1.0	71	82	+	nonrepeat	PGGB	2268	2268	1	
+seq42_1.0	72	84	+	nonrepeat	PGGB	2269	2300	32	
+seq42_1.0	73	85	+	nonrepeat	PGGB	2301	2301	1	
+seq42_1.0	74	87	+	nonrepeat	PGGB	2302	2385	84	
+seq43_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq43_1.0	2	2	+	nonrepeat	PGGB	55	55	1	
+seq43_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq43_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq43_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq43_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq43_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq43_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq43_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq43_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq43_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq43_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq43_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq43_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq43_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq43_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq43_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq43_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq43_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq43_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq43_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq43_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq43_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq43_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq43_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq43_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq43_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq43_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq43_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq43_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq43_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq43_1.0	32	RA_025_CAG_28	+	repeat	MOTIF	322	324	3	CAG
+seq43_1.0	33	RA_026_CAG_29	+	repeat	MOTIF	325	327	3	CAG
+seq43_1.0	34	RA_027_CAG_30	+	repeat	MOTIF	328	330	3	CAG
+seq43_1.0	35	RA_028_CAG_32	+	repeat	MOTIF	331	333	3	CAG
+seq43_1.0	36	RA_029_CAG_33	+	repeat	MOTIF	334	336	3	CAG
+seq43_1.0	37	RA_030_CAG_35	+	repeat	MOTIF	337	339	3	CAG
+seq43_1.0	38	RA_031_CAG_36	+	repeat	MOTIF	340	342	3	CAG
+seq43_1.0	39	RA_032_CAA_37	+	repeat	MOTIF	343	345	3	CAA
+seq43_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq43_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq43_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq43_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq43_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq43_1.0	45	PGGB_SPLIT_42_plus_361_456	+	boundary	PGGB_SPLIT	361	456	96	
+seq43_1.0	46	46	+	nonrepeat	PGGB	457	459	3	
+seq43_1.0	47	47	+	nonrepeat	PGGB	460	465	6	
+seq43_1.0	48	48	+	nonrepeat	PGGB	466	485	20	
+seq43_1.0	49	49	+	nonrepeat	PGGB	486	486	1	
+seq43_1.0	50	51	+	nonrepeat	PGGB	487	632	146	
+seq43_1.0	51	52	+	nonrepeat	PGGB	633	633	1	
+seq43_1.0	52	54	+	nonrepeat	PGGB	634	690	57	
+seq43_1.0	53	56	+	nonrepeat	PGGB	691	691	1	
+seq43_1.0	54	57	+	nonrepeat	PGGB	692	1004	313	
+seq43_1.0	55	58	+	nonrepeat	PGGB	1005	1005	1	
+seq43_1.0	56	60	+	nonrepeat	PGGB	1006	1085	80	
+seq43_1.0	57	62	+	nonrepeat	PGGB	1086	1086	1	
+seq43_1.0	58	63	+	nonrepeat	PGGB	1087	1241	155	
+seq43_1.0	59	65	+	nonrepeat	PGGB	1242	1242	1	
+seq43_1.0	60	66	+	nonrepeat	PGGB	1243	1268	26	
+seq43_1.0	61	67	+	nonrepeat	PGGB	1269	1269	1	
+seq43_1.0	62	69	+	nonrepeat	PGGB	1270	1502	233	
+seq43_1.0	63	70	+	nonrepeat	PGGB	1503	1503	1	
+seq43_1.0	64	72	+	nonrepeat	PGGB	1504	1942	439	
+seq43_1.0	65	73	+	nonrepeat	PGGB	1943	1943	1	
+seq43_1.0	66	75	+	nonrepeat	PGGB	1944	2027	84	
+seq43_1.0	67	76	+	nonrepeat	PGGB	2028	2028	1	
+seq43_1.0	68	78	+	nonrepeat	PGGB	2029	2039	11	
+seq43_1.0	69	79	+	nonrepeat	PGGB	2040	2040	1	
+seq43_1.0	70	81	+	nonrepeat	PGGB	2041	2270	230	
+seq43_1.0	71	82	+	nonrepeat	PGGB	2271	2271	1	
+seq43_1.0	72	84	+	nonrepeat	PGGB	2272	2303	32	
+seq43_1.0	73	85	+	nonrepeat	PGGB	2304	2304	1	
+seq43_1.0	74	87	+	nonrepeat	PGGB	2305	2388	84	
+seq44_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq44_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq44_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq44_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq44_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq44_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq44_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq44_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq44_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq44_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq44_1.0	11	RA_004_GAG_5	+	repeat	MOTIF	259	261	3	GAG
+seq44_1.0	12	RA_005_GCG_6	+	repeat	MOTIF	262	264	3	GCG
+seq44_1.0	13	RA_006_GCG_7	+	repeat	MOTIF	265	267	3	GCG
+seq44_1.0	14	RA_007_GCG_9	+	repeat	MOTIF	268	270	3	GCG
+seq44_1.0	15	RA_008_GCG_10	+	repeat	MOTIF	271	273	3	GCG
+seq44_1.0	16	RA_009_GCG_11	+	repeat	MOTIF	274	276	3	GCG
+seq44_1.0	17	RA_010_GCA_12	+	repeat	MOTIF	277	279	3	GCA
+seq44_1.0	18	RA_011_GCA_13	+	repeat	MOTIF	280	282	3	GCA
+seq44_1.0	19	RA_012_GCG_14	+	repeat	MOTIF	283	285	3	GCG
+seq44_1.0	20	RA_013_GCG_15	+	repeat	MOTIF	286	288	3	GCG
+seq44_1.0	21	RA_014_GCC_16	+	repeat	MOTIF	289	291	3	GCC
+seq44_1.0	22	RA_015_GCC_17	+	repeat	MOTIF	292	294	3	GCC
+seq44_1.0	23	RA_016_GCC_18	+	repeat	MOTIF	295	297	3	GCC
+seq44_1.0	24	RA_017_GCC_19	+	repeat	MOTIF	298	300	3	GCC
+seq44_1.0	25	RA_018_GCC_20	+	repeat	MOTIF	301	303	3	GCC
+seq44_1.0	26	RA_019_GCG_21	+	repeat	MOTIF	304	306	3	GCG
+seq44_1.0	27	RA_020_CAA_22	+	repeat	MOTIF	307	309	3	CAA
+seq44_1.0	28	RA_021_CAG_23	+	repeat	MOTIF	310	312	3	CAG
+seq44_1.0	29	RA_022_CAA_24	+	repeat	MOTIF	313	315	3	CAA
+seq44_1.0	30	RA_023_CAG_25	+	repeat	MOTIF	316	318	3	CAG
+seq44_1.0	31	RA_024_CAA_26	+	repeat	MOTIF	319	321	3	CAA
+seq44_1.0	32	RA_027_CAG_30	+	repeat	MOTIF	322	324	3	CAG
+seq44_1.0	33	RA_028_CAG_32	+	repeat	MOTIF	325	327	3	CAG
+seq44_1.0	34	RA_029_CAG_33	+	repeat	MOTIF	328	330	3	CAG
+seq44_1.0	35	RA_030_CAG_35	+	repeat	MOTIF	331	333	3	CAG
+seq44_1.0	36	RA_031_CAG_36	+	repeat	MOTIF	334	336	3	CAG
+seq44_1.0	37	RA_032_CAA_37	+	repeat	MOTIF	337	339	3	CAA
+seq44_1.0	38	RA_033_CAG_38	+	repeat	MOTIF	340	342	3	CAG
+seq44_1.0	39	RA_034_CAG_39	+	repeat	MOTIF	343	345	3	CAG
+seq44_1.0	40	RA_035_CAG_40	+	repeat	MOTIF	346	348	3	CAG
+seq44_1.0	41	RA_037_CAG_43	+	repeat	MOTIF	349	351	3	CAG
+seq44_1.0	42	RA_038_CAG_44	+	repeat	MOTIF	352	354	3	CAG
+seq44_1.0	43	RA_039_CAG_45	+	repeat	MOTIF	355	357	3	CAG
+seq44_1.0	44	RA_040_CAG_47	+	repeat	MOTIF	358	360	3	CAG
+seq44_1.0	45	PGGB_SPLIT_42_plus_361_450	+	boundary	PGGB_SPLIT	361	450	90	
+seq44_1.0	46	46	+	nonrepeat	PGGB	451	453	3	
+seq44_1.0	47	47	+	nonrepeat	PGGB	454	459	6	
+seq44_1.0	48	48	+	nonrepeat	PGGB	460	479	20	
+seq44_1.0	49	49	+	nonrepeat	PGGB	480	480	1	
+seq44_1.0	50	51	+	nonrepeat	PGGB	481	626	146	
+seq44_1.0	51	52	+	nonrepeat	PGGB	627	627	1	
+seq44_1.0	52	54	+	nonrepeat	PGGB	628	684	57	
+seq44_1.0	53	56	+	nonrepeat	PGGB	685	685	1	
+seq44_1.0	54	57	+	nonrepeat	PGGB	686	998	313	
+seq44_1.0	55	58	+	nonrepeat	PGGB	999	999	1	
+seq44_1.0	56	60	+	nonrepeat	PGGB	1000	1079	80	
+seq44_1.0	57	62	+	nonrepeat	PGGB	1080	1080	1	
+seq44_1.0	58	63	+	nonrepeat	PGGB	1081	1235	155	
+seq44_1.0	59	65	+	nonrepeat	PGGB	1236	1236	1	
+seq44_1.0	60	66	+	nonrepeat	PGGB	1237	1262	26	
+seq44_1.0	61	67	+	nonrepeat	PGGB	1263	1263	1	
+seq44_1.0	62	69	+	nonrepeat	PGGB	1264	1496	233	
+seq44_1.0	63	70	+	nonrepeat	PGGB	1497	1497	1	
+seq44_1.0	64	72	+	nonrepeat	PGGB	1498	1936	439	
+seq44_1.0	65	73	+	nonrepeat	PGGB	1937	1937	1	
+seq44_1.0	66	75	+	nonrepeat	PGGB	1938	2021	84	
+seq44_1.0	67	76	+	nonrepeat	PGGB	2022	2022	1	
+seq44_1.0	68	78	+	nonrepeat	PGGB	2023	2033	11	
+seq44_1.0	69	79	+	nonrepeat	PGGB	2034	2034	1	
+seq44_1.0	70	81	+	nonrepeat	PGGB	2035	2264	230	
+seq44_1.0	71	82	+	nonrepeat	PGGB	2265	2265	1	
+seq44_1.0	72	84	+	nonrepeat	PGGB	2266	2297	32	
+seq44_1.0	73	85	+	nonrepeat	PGGB	2298	2298	1	
+seq44_1.0	74	87	+	nonrepeat	PGGB	2299	2382	84	
+seq45_1.0	1	1	+	nonrepeat	PGGB	1	54	54	
+seq45_1.0	2	3	+	nonrepeat	PGGB	55	55	1	
+seq45_1.0	3	4	+	nonrepeat	PGGB	56	225	170	
+seq45_1.0	4	5	+	nonrepeat	PGGB	226	226	1	
+seq45_1.0	5	7	+	nonrepeat	PGGB	227	235	9	
+seq45_1.0	6	8	+	nonrepeat	PGGB	236	236	1	
+seq45_1.0	7	PGGB_SPLIT_10_plus_237_249	+	boundary	PGGB_SPLIT	237	249	13	
+seq45_1.0	8	RA_001_TCG_1	+	repeat	MOTIF	250	252	3	TCG
+seq45_1.0	9	RA_002_GCT_2	+	repeat	MOTIF	253	255	3	GCT
+seq45_1.0	10	RA_003_AAG_3	+	repeat	MOTIF	256	258	3	AAG
+seq45_1.0	11	RA_004_GAA_4	+	repeat	MOTIF	259	261	3	GAA
+seq45_1.0	12	RA_007_GCG_9	+	repeat	MOTIF	262	264	3	GCG
+seq45_1.0	13	RA_008_GCG_10	+	repeat	MOTIF	265	267	3	GCG
+seq45_1.0	14	RA_009_GCG_11	+	repeat	MOTIF	268	270	3	GCG
+seq45_1.0	15	RA_010_GCA_12	+	repeat	MOTIF	271	273	3	GCA
+seq45_1.0	16	RA_011_GCA_13	+	repeat	MOTIF	274	276	3	GCA
+seq45_1.0	17	RA_012_GCG_14	+	repeat	MOTIF	277	279	3	GCG
+seq45_1.0	18	RA_013_GCG_15	+	repeat	MOTIF	280	282	3	GCG
+seq45_1.0	19	RA_014_GCC_16	+	repeat	MOTIF	283	285	3	GCC
+seq45_1.0	20	RA_015_GCC_17	+	repeat	MOTIF	286	288	3	GCC
+seq45_1.0	21	RA_016_GCC_18	+	repeat	MOTIF	289	291	3	GCC
+seq45_1.0	22	RA_017_GCC_19	+	repeat	MOTIF	292	294	3	GCC
+seq45_1.0	23	RA_018_GCC_20	+	repeat	MOTIF	295	297	3	GCC
+seq45_1.0	24	RA_019_GCG_21	+	repeat	MOTIF	298	300	3	GCG
+seq45_1.0	25	RA_020_CAA_22	+	repeat	MOTIF	301	303	3	CAA
+seq45_1.0	26	RA_021_CAG_23	+	repeat	MOTIF	304	306	3	CAG
+seq45_1.0	27	RA_022_CAA_24	+	repeat	MOTIF	307	309	3	CAA
+seq45_1.0	28	RA_023_CAG_25	+	repeat	MOTIF	310	312	3	CAG
+seq45_1.0	29	RA_024_CAA_26	+	repeat	MOTIF	313	315	3	CAA
+seq45_1.0	30	RA_026_CAG_29	+	repeat	MOTIF	316	318	3	CAG
+seq45_1.0	31	RA_027_CAG_30	+	repeat	MOTIF	319	321	3	CAG
+seq45_1.0	32	RA_028_CAG_32	+	repeat	MOTIF	322	324	3	CAG
+seq45_1.0	33	RA_029_CAG_33	+	repeat	MOTIF	325	327	3	CAG
+seq45_1.0	34	RA_030_CAG_35	+	repeat	MOTIF	328	330	3	CAG
+seq45_1.0	35	RA_031_CAG_36	+	repeat	MOTIF	331	333	3	CAG
+seq45_1.0	36	RA_032_CAA_37	+	repeat	MOTIF	334	336	3	CAA
+seq45_1.0	37	RA_033_CAG_38	+	repeat	MOTIF	337	339	3	CAG
+seq45_1.0	38	RA_034_CAG_39	+	repeat	MOTIF	340	342	3	CAG
+seq45_1.0	39	RA_035_CAG_40	+	repeat	MOTIF	343	345	3	CAG
+seq45_1.0	40	RA_037_CAG_43	+	repeat	MOTIF	346	348	3	CAG
+seq45_1.0	41	RA_038_CAG_44	+	repeat	MOTIF	349	351	3	CAG
+seq45_1.0	42	RA_039_CAG_45	+	repeat	MOTIF	352	354	3	CAG
+seq45_1.0	43	RA_040_CAG_47	+	repeat	MOTIF	355	357	3	CAG
+seq45_1.0	44	RA_041_CAG_49	+	repeat	MOTIF	358	360	3	CAG
+seq45_1.0	45	PGGB_SPLIT_42_plus_361_447	+	boundary	PGGB_SPLIT	361	447	87	
+seq45_1.0	46	46	+	nonrepeat	PGGB	448	450	3	
+seq45_1.0	47	47	+	nonrepeat	PGGB	451	456	6	
+seq45_1.0	48	48	+	nonrepeat	PGGB	457	476	20	
+seq45_1.0	49	49	+	nonrepeat	PGGB	477	477	1	
+seq45_1.0	50	51	+	nonrepeat	PGGB	478	623	146	
+seq45_1.0	51	52	+	nonrepeat	PGGB	624	624	1	
+seq45_1.0	52	54	+	nonrepeat	PGGB	625	681	57	
+seq45_1.0	53	56	+	nonrepeat	PGGB	682	682	1	
+seq45_1.0	54	57	+	nonrepeat	PGGB	683	995	313	
+seq45_1.0	55	58	+	nonrepeat	PGGB	996	996	1	
+seq45_1.0	56	60	+	nonrepeat	PGGB	997	1076	80	
+seq45_1.0	57	62	+	nonrepeat	PGGB	1077	1077	1	
+seq45_1.0	58	63	+	nonrepeat	PGGB	1078	1232	155	
+seq45_1.0	59	64	+	nonrepeat	PGGB	1233	1233	1	
+seq45_1.0	60	66	+	nonrepeat	PGGB	1234	1259	26	
+seq45_1.0	61	67	+	nonrepeat	PGGB	1260	1260	1	
+seq45_1.0	62	69	+	nonrepeat	PGGB	1261	1493	233	
+seq45_1.0	63	70	+	nonrepeat	PGGB	1494	1494	1	
+seq45_1.0	64	72	+	nonrepeat	PGGB	1495	1933	439	
+seq45_1.0	65	73	+	nonrepeat	PGGB	1934	1934	1	
+seq45_1.0	66	75	+	nonrepeat	PGGB	1935	2018	84	
+seq45_1.0	67	76	+	nonrepeat	PGGB	2019	2019	1	
+seq45_1.0	68	78	+	nonrepeat	PGGB	2020	2030	11	
+seq45_1.0	69	79	+	nonrepeat	PGGB	2031	2031	1	
+seq45_1.0	70	81	+	nonrepeat	PGGB	2032	2261	230	
+seq45_1.0	71	82	+	nonrepeat	PGGB	2262	2262	1	
+seq45_1.0	72	84	+	nonrepeat	PGGB	2263	2294	32	
+seq45_1.0	73	85	+	nonrepeat	PGGB	2295	2295	1	
+seq45_1.0	74	87	+	nonrepeat	PGGB	2296	2379	84	

@@ -1,0 +1,15 @@
+IRF2BPL repeat-aware motif graph summary
+source_fasta: IRF2BPL\sample_repeats\HPRC.IRF2BPL.fasta
+region_1based: 250-360
+samples: 45
+alignment_columns: 41
+nodes: 50
+edges: 68
+top_tokens: CAG:640, GCG:356, GCC:225, CAA:176, GCA:88, TCG:45, GCT:45, AAG:45, GAA:29, GAG:16
+
+Interpretation:
+- Columns are aligned repeat-unit positions, not nucleotide coordinates.
+- Nodes are motif choices observed in each column.
+- Edges are observed transitions between consecutive non-gap nodes in each sample path.
+- High-support horizontal same-token edges show shared repeat structure.
+- Low-support branches and red cross-token edges mark interruptions or allele-specific changes.

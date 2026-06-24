@@ -1,0 +1,11 @@
+motif	windows	reference_windows	sample_windows	paths	total_copies	min_copies	max_copies	mean_copies	total_repeat_bp	min_repeat_bp	max_repeat_bp	mean_repeat_bp	cycle_statuses	flagged_windows	quality_flags	kmer_cycle
+AAA	6	6	0	3	57	4	12	9.50	171	12	36	28.50	cycle_consistent:6	1	at_min_repeat_threshold:1	AAA,AAA,AAA
+AGC	3	0	3	3	65	4	37	21.67	195	12	111	65.00	cycle_consistent:3	1	at_min_repeat_threshold:1	AGC,GCA,CAG
+CAG	2194	8	2186	1120	17279	4	51	7.88	51837	12	153	23.63	cycle_consistent:2194	2138	at_min_repeat_threshold:36;nearby_same_motif_unit:2137	CAG,AGC,GCA
+CCG	1	0	1	1	9	9	9	9.00	27	27	27	27.00	cycle_consistent:1	0		CCG,CGC,GCC
+CGC	4	0	4	4	21	4	7	5.25	63	12	21	15.75	cycle_consistent:4	1	at_min_repeat_threshold:1	CGC,GCC,CCG
+GCA	7	0	7	6	101	4	35	14.43	303	12	105	43.29	cycle_consistent:7	2	at_min_repeat_threshold:1;nearby_same_motif_unit:2	GCA,CAG,AGC
+GCC	3357	12	3345	1120	20219	4	12	6.02	60657	12	36	18.07	cycle_consistent:3357	1122	at_min_repeat_threshold:1122	GCC,CCG,CGC
+GCG	600	4	596	599	2999	4	5	5.00	8997	12	15	14.99	cycle_consistent:600	1	at_min_repeat_threshold:1	GCG,CGG,GGC
+GGC	520	0	520	520	3116	4	7	5.99	9348	12	21	17.98	cycle_consistent:520	2	at_min_repeat_threshold:2	GGC,GCG,CGG
+TTT	4	4	0	3	32	8	8	8.00	96	24	24	24.00	cycle_consistent:4	0		TTT,TTT,TTT

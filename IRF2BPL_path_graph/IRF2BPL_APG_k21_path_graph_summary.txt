@@ -1,0 +1,7 @@
+input_fastas	322
+k	21
+raw_kmer_nodes	2601
+raw_kmer_edges	2618
+compressed_unitigs	54
+compressed_edges	67
+max_unitig_support	322

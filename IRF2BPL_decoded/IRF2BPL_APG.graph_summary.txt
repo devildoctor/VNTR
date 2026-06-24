@@ -1,0 +1,7 @@
+all_graph_nodes	5200
+all_graph_edges	5236
+branch_or_terminal_nodes	76
+visualized_nodes	180
+visualized_edges	112
+out_degree_distribution	[(1, 5161), (2, 36), (3, 1)]
+edge_mask_distribution	[(0, 2), (1, 812), (2, 1780), (3, 1), (4, 1746), (5, 17), (6, 2), (8, 823), (10, 13), (12, 3), (14, 1)]

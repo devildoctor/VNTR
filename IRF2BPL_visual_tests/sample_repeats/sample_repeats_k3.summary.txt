@@ -1,0 +1,6 @@
+input_files	7
+k	3
+windows	1098
+flank	80
+motif_lengths	3
+min_repeats	4

@@ -1,0 +1,192 @@
+sample	event_type	start_column	end_column	detail	support
+seq10_14.0	gap_bridge	23	25	C023_CAG->C025_CAG; skipped_columns=1	3
+seq10_14.0	alt_node	25	25	C025_CAG:CAG	23
+seq10_14.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq10_14.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq11_3.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq11_3.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq11_3.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq12_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq12_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq12_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq13_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq13_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq13_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq14_4.0	alt_node	25	25	C025_CAG:CAG	23
+seq14_4.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq14_4.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq15_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq15_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq15_1.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq15_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq16_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq16_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq16_1.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq16_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq16_1.0	alt_node	39	39	C039_CAA:CAA	3
+seq17_3.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq17_3.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq17_3.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq18_3.0	alt_node	4	4	C004_GAG:GAG	16
+seq18_3.0	alt_node	25	25	C025_CAG:CAG	23
+seq18_3.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq18_3.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq19_13.0	alt_node	25	25	C025_CAG:CAG	23
+seq19_13.0	alt_node	29	29	C029_CAA:CAA	2
+seq19_13.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq19_13.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq1_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq1_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq1_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq1_65.5	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq1_65.5	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq1_65.5	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq20_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq20_1.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq20_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq21_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq21_1.0	alt_node	29	29	C029_CAA:CAA	2
+seq21_1.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq21_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq22_2.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq22_2.0	alt_node	27	27	C027_CAA:CAA	2
+seq22_2.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq22_2.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq23_12.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq23_12.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq23_12.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq24_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq24_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq24_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq25_2.0	alt_node	4	4	C004_GAG:GAG	16
+seq25_2.0	alt_node	25	25	C025_CAG:CAG	23
+seq25_2.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq25_2.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq26_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq26_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq26_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq27_3.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq27_3.0	alt_node	27	27	C027_CAA:CAA	2
+seq27_3.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq27_3.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq28_3.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq28_3.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq28_3.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq29_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq29_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq29_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq2_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq2_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq2_1.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq2_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq2_161.5	alt_node	4	4	C004_GAG:GAG	16
+seq2_161.5	alt_node	25	25	C025_CAG:CAG	23
+seq2_161.5	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq2_161.5	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq30_1.0	gap_bridge	23	25	C023_CAG->C025_CAG; skipped_columns=1	3
+seq30_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq30_1.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq30_1.0	alt_node	36	36	C036_CAA:CAA	2
+seq31_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq31_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq31_1.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq31_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq31_1.0	alt_node	39	39	C039_CAA:CAA	3
+seq31_1.0	singleton_edge	39	40	C039_CAA->C040_CAA	1
+seq31_1.0	singleton_node	40	40	C040_CAA:CAA	1
+seq32_1.0	gap_bridge	3	6	C003_AAG->C006_GAG; skipped_columns=2	1
+seq32_1.0	singleton_edge	3	6	C003_AAG->C006_GAG	1
+seq32_1.0	singleton_edge	6	7	C006_GAG->C007_GCG	1
+seq32_1.0	singleton_node	6	6	C006_GAG:GAG	1
+seq32_1.0	gap_bridge	9	12	C009_GCG->C012_GCG; skipped_columns=2	1
+seq32_1.0	singleton_edge	9	12	C009_GCG->C012_GCG	1
+seq32_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq32_1.0	alt_node	33	33	C033_CAG:CAG	7
+seq32_1.0	singleton_edge	35	36	C035_CAG->C036_CAG	1
+seq32_1.0	singleton_edge	36	37	C036_CAG->C037_CAG	1
+seq32_1.0	singleton_node	36	36	C036_CAG:CAG	1
+seq32_1.0	singleton_edge	40	41	C040_CAG->C041_CAA	1
+seq32_1.0	singleton_node	41	41	C041_CAA:CAA	1
+seq33_2.0	alt_node	4	4	C004_GAG:GAG	16
+seq33_2.0	alt_node	25	25	C025_CAG:CAG	23
+seq33_2.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq33_2.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq34_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq34_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq34_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq35_1.0	gap_bridge	23	25	C023_CAG->C025_CAG; skipped_columns=1	3
+seq35_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq35_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq35_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq36_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq36_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq36_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq37_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq37_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq37_1.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq37_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq38_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq38_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq38_1.0	gap_bridge	31	33	C031_CAG->C033_CAG; skipped_columns=1	2
+seq38_1.0	alt_node	33	33	C033_CAG:CAG	7
+seq38_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq38_1.0	alt_node	39	39	C039_CAA:CAA	3
+seq39_1.0	long_gap_bridge	24	28	C024_CAA->C028_CAG; skipped_columns=3	1
+seq39_1.0	singleton_edge	24	28	C024_CAA->C028_CAG	1
+seq39_1.0	alt_node	33	33	C033_CAG:CAG	7
+seq39_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq39_1.0	alt_node	41	41	C041_CAG:CAG	2
+seq3_107.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq3_107.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq3_107.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq40_1.0	gap_bridge	24	27	C024_CAA->C027_CAG; skipped_columns=2	2
+seq40_1.0	gap_bridge	31	33	C031_CAG->C033_CAG; skipped_columns=1	2
+seq40_1.0	alt_node	33	33	C033_CAG:CAG	7
+seq40_1.0	alt_node	36	36	C036_CAA:CAA	2
+seq41_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq41_1.0	gap_bridge	19	22	C019_GCG->C022_CAA; skipped_columns=2	1
+seq41_1.0	singleton_edge	19	22	C019_GCG->C022_CAA	1
+seq41_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq41_1.0	alt_node	33	33	C033_CAG:CAG	7
+seq41_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq42_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq42_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq42_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq43_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq43_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq43_1.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq43_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq44_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq44_1.0	gap_bridge	24	27	C024_CAA->C027_CAG; skipped_columns=2	2
+seq44_1.0	alt_node	33	33	C033_CAG:CAG	7
+seq44_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq45_1.0	gap_bridge	4	7	C004_GAA->C007_GCG; skipped_columns=2	1
+seq45_1.0	singleton_edge	4	7	C004_GAA->C007_GCG	1
+seq45_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq45_1.0	alt_node	33	33	C033_CAG:CAG	7
+seq45_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq45_1.0	alt_node	41	41	C041_CAG:CAG	2
+seq4_1.0	singleton_edge	23	24	C023_CAG->C024_CAG	1
+seq4_1.0	singleton_edge	24	25	C024_CAG->C025_CAG	1
+seq4_1.0	singleton_node	24	24	C024_CAG:CAG	1
+seq4_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq4_1.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq4_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq5_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq5_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq5_1.0	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq5_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq6_32.5	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq6_32.5	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq6_32.5	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq7_0.5	alt_node	4	4	C004_GAG:GAG	16
+seq7_0.5	alt_node	25	25	C025_CAG:CAG	23
+seq7_0.5	gap_bridge	32	35	C032_CAA->C035_CAG; skipped_columns=2	11
+seq7_0.5	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq8_1.0	alt_node	4	4	C004_GAG:GAG	16
+seq8_1.0	alt_node	25	25	C025_CAG:CAG	23
+seq8_1.0	gap_bridge	31	34	C031_CAG->C034_CAG; skipped_columns=2	8
+seq8_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44
+seq9_1.0	gap_bridge	24	26	C024_CAA->C026_CAG; skipped_columns=1	21
+seq9_1.0	gap_bridge	32	34	C032_CAA->C034_CAG; skipped_columns=1	21
+seq9_1.0	gap_bridge	35	37	C035_CAG->C037_CAG; skipped_columns=1	44

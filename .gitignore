@@ -1,0 +1,36 @@
+# Local agent and editor state
+.agents/
+.codex/
+*.log
+*.tmp
+~$*
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# JavaScript dependencies/build caches
+node_modules/
+.npm/
+.vite/
+
+# Temporary working directories
+tmp/
+compact_image_check/
+
+# Nested repository metadata kept out of this project history
+.git.invalid-empty-*/
+danbing-tk/
+danbing-tk/.git/
+danbing-tk/.gitmodules
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

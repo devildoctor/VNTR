@@ -1,0 +1,9 @@
+input_files	322
+paths	322
+k	3
+unique_kmers	64
+tandem_repeats	1925
+motif_lengths	3
+min_repeats	4
+step_x	8
+row_height	16
